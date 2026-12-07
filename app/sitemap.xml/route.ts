@@ -10,7 +10,6 @@ type SitemapEntry = {
 const STATIC_ENTRIES: readonly SitemapEntry[] = [
   { path: '', lastModified: '2026-07-28' },
   { path: '/services', lastModified: '2026-07-28' },
-  { path: '/blog/top-30-offshore-development-companies', lastModified: '2026-07-29' },
   { path: '/research', lastModified: '2026-07-28' },
   { path: '/contact-us', lastModified: '2026-10-19' },
   { path: '/about', lastModified: '2026-10-19' },

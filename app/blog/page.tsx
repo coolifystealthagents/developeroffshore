@@ -1,6 +1,5 @@
 import type { CSSProperties } from 'react';
 import type { Metadata } from 'next';
-import { FeaturedComparison } from './FeaturedComparison';
 import { Header, Footer, PageHero } from '../components';
 import { blogPosts } from '../data';
 import { compareNewestBatchFirst, postsPerPage } from '../fleet-data';
@@ -98,7 +97,6 @@ export default function Blog() {
             </nav>
           </div>
         </section>
-        <FeaturedComparison />
       </main>
       <Footer />
     </>
