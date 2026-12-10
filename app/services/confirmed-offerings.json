@@ -194,5 +194,269 @@
     "owner": "Your platform owner approves production access, maintenance windows, budgets and cutover or rollback decisions. The offshore lead maintains the validation evidence.",
     "photo": "/confirmed-services/project-planning.jpg",
     "alt": "A software team reviewing a planning board"
+  },
+  "wordpress-content-and-layout-changes": {
+    "title": "WordPress Content Updates and Layout Fixes",
+    "group": "build",
+    "workflow": [
+      "Start from the affected URL and a preview of the current template. Inventory shared blocks, breakpoints and the pages that inherit them.",
+      "Edit the smallest appropriate block or template in staging. Check the content, keyboard navigation and layout at mobile and desktop widths.",
+      "Show the editor the before and after views and note which blocks can be edited safely. The site owner approves the release."
+    ],
+    "example": "A reusable promo block renders wider than the page on small screens. Check the representative templates and have the editor approve the corrected layout in preview.",
+    "deliverable": "A staged WordPress layout revision with acceptance checks and editor handoff.",
+    "owner": "The product owner approves acceptance criteria and scope. The technical lead approves architecture, release evidence and changes to production.",
+    "photo": "/confirmed-services/wordpress-content-and-layout-changes.jpg",
+    "alt": "Two colleagues review a WordPress page on an office monitor",
+    "questions": [
+      {
+        "question": "Can we change one page without moving other layouts?",
+        "answer": "Yes, when the change belongs to a dedicated page or block. We identify inherited styles first and ask for approval before changing anything shared."
+      },
+      {
+        "question": "What should the editor review?",
+        "answer": "Review the draft copy, links, image crop, keyboard order and small-screen layout using the staging URL."
+      }
+    ]
+  },
+  "mobile-app-maintenance-services": {
+    "title": "Mobile App Maintenance and Release Support",
+    "group": "operate",
+    "workflow": [
+      "Group incoming issues by OS version, device and affected user flow. Record the expected behavior and what can be reproduced.",
+      "Make the scoped change on a versioned branch. Check the affected OS range, the nearby flows and a production-like build on test devices.",
+      "Publish a release note, a device and version test matrix, and the checks to run after rollout. Your release owner confirms the store submission."
+    ],
+    "example": "A new operating system release changes how a notification appears. Test the affected versions and record whether the fix requires a store submission.",
+    "deliverable": "A maintenance backlog, compatibility review and release checklist.",
+    "owner": "Your platform owner approves production access, maintenance windows, budgets and cutover or rollback decisions. The offshore lead maintains the validation evidence.",
+    "photo": "/confirmed-services/mobile-app-maintenance-services.jpg",
+    "alt": "Two engineers discuss a test at a shared desk in a development office",
+    "questions": [
+      {
+        "question": "How do you handle a bug that only occurs on one device?",
+        "answer": "Record its OS and app version, reproduce the narrow flow on a representative device, and state which neighboring versions were tested."
+      },
+      {
+        "question": "Who approves an update for the app stores?",
+        "answer": "Your release owner approves the signed build, store submission and rollout timing. The team packages the evidence and handles the agreed engineering steps."
+      }
+    ]
+  },
+  "react-developers-with-a-lead": {
+    "title": "Managed React Developers with Lead Oversight",
+    "group": "teams",
+    "workflow": [
+      "The React lead turns a feature brief into component boundaries, acceptance checks and a named reviewer for each pull request.",
+      "Developers implement within the existing React conventions. The lead reviews component behavior, accessibility and the effect on shared state.",
+      "The delivery lead reports pending decisions and regression evidence at the agreed overlap time. Your product owner decides scope and release priority."
+    ],
+    "example": "A release has several component changes under different reviewers. Have the React lead separate approval responsibilities and document the testing expected for each change.",
+    "deliverable": "A React team review plan, ownership map and communication cadence.",
+    "owner": "The customer owns the roadmap, role selection, access and performance decisions. The delivery lead coordinates onboarding and documents ownership.",
+    "photo": "/confirmed-services/react-developers-with-a-lead.jpg",
+    "alt": "A development team discusses a work plan at a whiteboard",
+    "questions": [
+      {
+        "question": "Who reviews work when several engineers touch the same UI?",
+        "answer": "The lead assigns reviewers before work starts and consolidates related changes for an integrated preview before the product owner signs off."
+      },
+      {
+        "question": "How is review time coordinated?",
+        "answer": "Agree a shared working window and record design decisions and open questions on the relevant pull request for asynchronous review."
+      }
+    ]
+  },
+  "ai-features-in-react-apps": {
+    "title": "AI Chat and Search Integration for React Applications",
+    "group": "build",
+    "workflow": [
+      "Define the allowed task, approved sources, permission model and expected response when the feature has insufficient evidence.",
+      "Implement the React interaction, including loading, citations where available, an empty state and an escalation path. Keep provider details behind the app's approved service interface.",
+      "Test against representative approved prompts and role permissions. Hand over the evaluation results and controls to the product and security owners before release."
+    ],
+    "example": "A document search feature summarizes only material the signed-in person can access. Define fallback behavior when the source cannot be found and test permissions on staging.",
+    "deliverable": "A React AI feature scope, evaluation cases and approved integration handoff.",
+    "owner": "The product owner approves acceptance criteria and scope. The technical lead approves architecture, release evidence and changes to production.",
+    "photo": "/confirmed-services/ai-features-in-react-apps.jpg",
+    "alt": "An engineer works at a laptop with code visible on a nearby monitor",
+    "questions": [
+      {
+        "question": "How do you keep restricted documents out of results?",
+        "answer": "Apply the signed-in user's existing access rules where sources are retrieved and test that excluded material stays out of both results and cited links."
+      },
+      {
+        "question": "What happens when there is no reliable answer?",
+        "answer": "Agree a clear fallback such as source links, a request for clarification or a route to a human reviewer. Test the fallback before release."
+      }
+    ]
+  },
+  "offshore-legacy-system-integration": {
+    "title": "Offshore Legacy System Integration Services",
+    "group": "integrate",
+    "workflow": [
+      "Inventory the legacy interface, data owner and expected refresh schedule. Record the fields the modern system actually needs and where their definitions differ.",
+      "Build the adapter against reviewed sample records and the agreed contract. Validate retries, duplicates and the behavior when the legacy feed is delayed.",
+      "Document the integration boundary, reconciliation checks and operational owner. The application owner signs off on the cutover."
+    ],
+    "example": "A legacy billing adapter exports data nightly while the new portal expects current status. Set freshness rules and agree how the portal displays unavailable data.",
+    "deliverable": "An integration map and reconciliation tests for legacy and modern systems.",
+    "owner": "The application and data owners approve mappings, permission changes and the final move. The team documents reconciliation and routes discrepancies for decision.",
+    "photo": "/confirmed-services/offshore-legacy-system-integration.jpg",
+    "alt": "Engineers review an established computer system at an office workstation",
+    "questions": [
+      {
+        "question": "Can we integrate without replacing the legacy application?",
+        "answer": "Yes, where the source exposes a supported export or interface. We assess interface limits and data freshness before agreeing the scope."
+      },
+      {
+        "question": "What should operations see when the feed stops?",
+        "answer": "Agree an observable status, a safe display for stale records, and the team responsible for restoring or replaying the feed."
+      }
+    ]
+  },
+  "offshore-crm-data-migration": {
+    "title": "CRM Data Migration & Cleanup for HubSpot and Other CRMs",
+    "group": "integrate",
+    "workflow": [
+      "Inventory source objects, record identifiers and links. Agree with the CRM owner which fields map, which values transform and how duplicates are reviewed.",
+      "Run a rehearsal with an approved dataset. Compare object counts, key relationships and sample histories, and record rows that require a decision.",
+      "Hand the CRM administrator the mapping, reconciliation report and unresolved records. The administrator approves the final load and access rules."
+    ],
+    "example": "Older records contain duplicate organizations with separate opportunities. Agree the linking rules and identify conflicts before the dry run.",
+    "deliverable": "A CRM field map, reconciliation record and deduplication decision log.",
+    "owner": "The application and data owners approve mappings, permission changes and the final move. The team documents reconciliation and routes discrepancies for decision.",
+    "photo": "/confirmed-services/offshore-crm-data-migration.jpg",
+    "alt": "Two colleagues examine documents beside their monitors",
+    "questions": [
+      {
+        "question": "How do you handle duplicate companies with separate deals?",
+        "answer": "Preserve the source IDs and deal relationships. Present the proposed merge or parent mapping to the CRM owner before modifying records."
+      },
+      {
+        "question": "What proves the new CRM is ready?",
+        "answer": "Compare counts and sampled field values, then validate important relationships and exception handling with the CRM administrator before sign-off."
+      }
+    ]
+  },
+  "offshore-embedded-systems-testing": {
+    "title": "Embedded Software Testing & QA Automation Support",
+    "group": "build",
+    "workflow": [
+      "Agree the hardware revision, firmware build and supported scenarios. Record the test bench configuration so the team can repeat the work.",
+      "Run prioritized manual or automated checks covering the agreed interfaces, startup and recovery behavior. Preserve observed outcomes with the matching build and setup.",
+      "Report reproducible defects and regression evidence. The product or hardware owner decides which findings block release."
+    ],
+    "example": "A device reports stale sensor values after a suspend and resume. Record firmware, configuration and repeatability so the hardware owner can isolate the source.",
+    "deliverable": "An embedded validation plan, repeatable test evidence and defect register.",
+    "owner": "The product owner approves acceptance criteria and scope. The technical lead approves architecture, release evidence and changes to production.",
+    "photo": "/confirmed-services/offshore-embedded-systems-testing.jpg",
+    "alt": "An engineer works with connected equipment and a laptop on a workbench",
+    "questions": [
+      {
+        "question": "What information should we supply for a device bug?",
+        "answer": "Provide the hardware revision, firmware build, conditions, expected result and any approved logs so the test team can reproduce the observation."
+      },
+      {
+        "question": "How do you distinguish bench issues from product defects?",
+        "answer": "Record the harness, device and configuration, then repeat the check on a second approved setup when available before assigning the finding."
+      }
+    ]
+  },
+  "api-documentation": {
+    "title": "Developer-Friendly API Documentation",
+    "group": "integrate",
+    "workflow": [
+      "Agree which endpoints, versions and integration audiences to cover. Start from the reviewed contract, the implementation and a non-production environment.",
+      "Document parameters, authentication expectations, representative requests and error responses. Run the examples against staging where the team has approved access.",
+      "Publish examples and change notes alongside the reference. Name the maintainer who approves updates when the contract changes."
+    ],
+    "example": "An endpoint accepts several optional fields but applies a required rule when one flag is set. Confirm the contract and add request and error examples.",
+    "deliverable": "An API reference with request examples, versioning and review ownership.",
+    "owner": "The application and data owners approve mappings, permission changes and the final move. The team documents reconciliation and routes discrepancies for decision.",
+    "photo": "/confirmed-services/api-documentation.jpg",
+    "alt": "Two developers review implementation details at a monitor",
+    "questions": [
+      {
+        "question": "Can documentation handle several supported API versions?",
+        "answer": "Yes. Mark the version each example targets, call out incompatible changes and maintain separate references where the contracts differ."
+      },
+      {
+        "question": "How are example requests checked?",
+        "answer": "Use sanitized data and staging access to verify successful and expected error responses. Keep production credentials and records out of examples."
+      }
+    ]
+  },
+  "offshore-database-migration-services": {
+    "title": "Offshore Database Migration and Cutover Planning",
+    "group": "integrate",
+    "workflow": [
+      "Inventory schema objects, dependencies, database size and write patterns. Agree the allowed interruption and the conditions that require rollback.",
+      "Rehearse schema conversion and transfer in staging. Measure the cutover window there and reconcile counts, keys and representative queries against the source.",
+      "Coordinate the approved cutover and monitor the agreed indicators. Hand the database owner the validation record and rollback decision points."
+    ],
+    "example": "A child table is missing a parent record during rehearsal. Preserve the reconciliation evidence and agree hold criteria before attempting production cutover.",
+    "deliverable": "A database migration runbook with integrity checks and approved rollback thresholds.",
+    "owner": "The application and data owners approve mappings, permission changes and the final move. The team documents reconciliation and routes discrepancies for decision.",
+    "photo": "/confirmed-services/offshore-database-migration-services.jpg",
+    "alt": "An engineer checks reference material beside a database workstation",
+    "questions": [
+      {
+        "question": "How do you plan for a short cutover?",
+        "answer": "Use rehearsals to understand transfer duration and write activity, then let the database owner approve the acceptable window and contingency plan."
+      },
+      {
+        "question": "What if validation finds missing rows?",
+        "answer": "Keep the migration in review, record differences and follow the approved hold or rollback criteria before redirecting traffic."
+      }
+    ]
+  },
+  "offshore-crm-customization-services": {
+    "title": "Offshore CRM Customization and Workflow Development",
+    "group": "integrate",
+    "workflow": [
+      "Review the current CRM workflow, fields, permissions and reports with the process owner. Agree which teams should see the new behavior.",
+      "Implement the minimum workflow, module or integration change in a sandbox. Test normal transitions, reopening, historical records and role-specific exceptions.",
+      "Share a change log and rollback steps with the CRM administrator. The owner approves the release and follow-up review."
+    ],
+    "example": "A new stage rule would prevent a regional team from reopening a deal. Review the affected profiles and confirm staging behavior before release.",
+    "deliverable": "A CRM workflow change plan, test evidence and admin handoff.",
+    "owner": "The application and data owners approve mappings, permission changes and the final move. The team documents reconciliation and routes discrepancies for decision.",
+    "photo": "/confirmed-services/offshore-crm-customization-services.jpg",
+    "alt": "A project team discusses changes around a shared table",
+    "questions": [
+      {
+        "question": "Will the changes affect historical deals?",
+        "answer": "The impact depends on the workflow. We test historical examples and agree whether records need a backfill before changing production."
+      },
+      {
+        "question": "Who maintains the new workflow?",
+        "answer": "The CRM administrator gets the trigger and field definitions, affected roles, testing evidence and the steps for changing or reversing it."
+      }
+    ]
+  },
+  "offshore-erp-implementation-services": {
+    "title": "Offshore ERP Implementation and Customization",
+    "group": "integrate",
+    "workflow": [
+      "Map ERP processes, data owners and integrations. Agree the posting rules and which scenarios require finance, operations or fulfillment approval.",
+      "Configure modules and data flows in a test environment. Reconcile orders, inventory and ledger examples across ERP and connected systems.",
+      "Prepare a cutover sequence, operational support plan and exception register. Each functional owner approves their reconciliation before go-live."
+    ],
+    "example": "An order imports tax and freight into different ledgers than expected. Reconcile both systems and route the mapping decision before cutover.",
+    "deliverable": "An ERP integration map, scenario test coverage and sign-off plan.",
+    "owner": "The application and data owners approve mappings, permission changes and the final move. The team documents reconciliation and routes discrepancies for decision.",
+    "photo": "/confirmed-services/offshore-erp-implementation-services.jpg",
+    "alt": "A group reviews a process document beside their office workstations",
+    "questions": [
+      {
+        "question": "Which system should own an order or inventory value?",
+        "answer": "Document which system is authoritative for each field and event. Review the split with the functional teams before configuring the integration."
+      },
+      {
+        "question": "What does the ERP handoff contain?",
+        "answer": "Expect a configuration and integration map, scenario results, reconciliation evidence, cutover steps and named support owners."
+      }
+    ]
   }
 }

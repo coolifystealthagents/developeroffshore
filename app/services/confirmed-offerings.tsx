@@ -12,6 +12,7 @@ type Offering = {
   owner: string;
   photo: string;
   alt: string;
+  questions?: { question: string; answer: string }[];
 };
 
 export const confirmedOfferings: Record<string, Offering> = data;
@@ -52,6 +53,10 @@ export function ConfirmedDirectory() {
 }
 
 export function ConfirmedOffering({ offering }: { offering: Offering }) {
+  const questions = offering.questions ?? [
+    { question: 'What should be included in the first example?', answer: `${offering.deliverable} Use fictional or redacted records when scoping the work.` },
+    { question: 'Where do exceptions go?', answer: offering.owner },
+  ];
   return <article className="confirmed-offering">
     <header className="confirmed-hero">
       <div>
@@ -74,8 +79,9 @@ export function ConfirmedOffering({ offering }: { offering: Offering }) {
     </section>
     <section id="offering-faq" className="confirmed-band confirmed-faq">
       <h2>Questions before starting</h2>
-      <details><summary>What should be included in the first example?</summary><p>{offering.deliverable} Use fictional or redacted records when scoping the work.</p></details>
-      <details><summary>Where do exceptions go?</summary><p>{offering.owner}</p></details>
+      {questions.map(({ question, answer }) => (
+        <details key={question}><summary>{question}</summary><p>{answer}</p></details>
+      ))}
     </section>
     <footer className="confirmed-band confirmed-close">
       <h2>Plan the first handoff</h2><p>Bring a representative task, its approved source and the name of the reviewer.</p><Link className="confirmed-action" href="/contact-us">Schedule a consultation</Link>
