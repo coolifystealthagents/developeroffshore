@@ -1,3 +1,4 @@
+import { ConfirmedDirectory } from './confirmed-offerings';
 import { serviceEditorial, serviceGroups } from './editorial';
 import './directory.css';
 import type { CSSProperties } from 'react';
@@ -221,7 +222,8 @@ export default function Services() {
           </div>
         </section>
 
-        <CTA />
+<ConfirmedDirectory />
+            <CTA />
       </main>
       <Footer />
     </>

@@ -1,3 +1,4 @@
+import { confirmedOfferings } from '../services/confirmed-offerings';
 import { alternativePages } from '../alternatives-data';
 import { blogPosts, site } from '../data';
 import { fleetServices, postsPerPage, researchPosts } from '../fleet-data';
@@ -62,6 +63,7 @@ export function GET() {
     ...STATIC_ENTRIES,
     ...blogPages,
     { path: '/alternatives', lastModified: ALTERNATIVES_LAST_MODIFIED },
+    ...Object.keys(confirmedOfferings).map((slug) => ({ path: `/services/${slug}`, lastModified: SERVICES_LAST_MODIFIED })),
     ...fleetServices.map((service) => ({
       path: `/services/${service.slug}`,
       lastModified: SERVICES_LAST_MODIFIED,

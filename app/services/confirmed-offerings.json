@@ -1,0 +1,198 @@
+{
+  "dedicated-offshore-development-team": {
+    "title": "Direct-Control Dedicated Offshore Development Team",
+    "group": "teams",
+    "workflow": [
+      "Direct Team Management",
+      "Communication Protocols",
+      "Performance Expectations and Feedback Loops"
+    ],
+    "example": "A product lead needs an existing engineer to keep ownership of a billing integration while adding offshore engineers to delivery. Agree review rights and the handover before assigning tickets.",
+    "deliverable": "A team onboarding plan, responsibility matrix and feedback cadence.",
+    "owner": "The customer owns the roadmap, role selection, access and performance decisions. The delivery lead coordinates onboarding and documents ownership.",
+    "photo": "/confirmed-services/dedicated-offshore-development-team.jpg",
+    "alt": "A brief question between two colleagues"
+  },
+  "offshore-hr-and-employment-services": {
+    "title": "Offshore staffing and employment coordination",
+    "group": "teams",
+    "workflow": [
+      "Employment Administration",
+      "Team Retention and HR Management",
+      "Administrative Support"
+    ],
+    "example": "A team schedule change affects overlap with the client. List the proposed hours and policy dependencies and route employment decisions to the responsible employer.",
+    "deliverable": "An employment coordination plan with role, reporting and escalation responsibilities.",
+    "owner": "The customer owns the roadmap, role selection, access and performance decisions. The delivery lead coordinates onboarding and documents ownership.",
+    "photo": "/confirmed-services/offshore-hr-and-employment-services.jpg",
+    "alt": "Following up on one missing piece"
+  },
+  "hire-offshore-developers-philippines": {
+    "title": "Dedicated Offshore Developers from the Philippines: Recruitment, Employment & Support",
+    "group": "teams",
+    "workflow": [
+      "Role Scoping and Candidate Sourcing for Philippine Developers",
+      "Employment, Payroll and Onboarding Support",
+      "Day-to-Day Developer Support and Replacement Process"
+    ],
+    "example": "A developer starts before access to a test environment is approved. Use a sanitized onboarding task and route access approval to the customer owner.",
+    "deliverable": "A hiring stage plan and first-week onboarding checklist for a Philippines-based placement.",
+    "owner": "The customer owns the roadmap, role selection, access and performance decisions. The delivery lead coordinates onboarding and documents ownership.",
+    "photo": "/confirmed-services/hire-offshore-developers-philippines.jpg",
+    "alt": "Someone retrieving an item from its normal storage"
+  },
+  "custom-web-application-development": {
+    "title": "Custom Web Application Development",
+    "group": "build",
+    "workflow": [
+      "Discovery & Requirements",
+      "Architecture & Tech Stack",
+      "Delivery & Post-Launch"
+    ],
+    "example": "A service portal needs a manager approval path for incomplete requests. Agree the state changes and handoff rules before implementing and testing it.",
+    "deliverable": "A feature and acceptance plan with staged review, walkthrough and handover notes.",
+    "owner": "The product owner approves acceptance criteria and scope. The technical lead approves architecture, release evidence and changes to production.",
+    "photo": "/confirmed-services/custom-web-application-development.jpg",
+    "alt": "A field note or paper worklist being updated"
+  },
+  "mern-stack-development-services": {
+    "title": "MERN Stack Development Services from Offshore Philippine Engineers",
+    "group": "build",
+    "workflow": [
+      "React Frontend and Node.js/Express API Development",
+      "Developer Recruitment and Team Setup",
+      "QA Automation and DevOps Release Support"
+    ],
+    "example": "A React editor displays stale state after an Express request succeeds. Trace the data model and client update paths in staging and add a targeted regression check.",
+    "deliverable": "A MERN architecture outline with data flows, sprint scope and test plan.",
+    "owner": "The product owner approves acceptance criteria and scope. The technical lead approves architecture, release evidence and changes to production.",
+    "photo": "/confirmed-services/mern-stack-development-services.jpg",
+    "alt": "Checking a discrepancy against a second source"
+  },
+  "cms-and-custom-plug-in-development": {
+    "title": "JavaScript CMS and Plug-in Development",
+    "group": "build",
+    "workflow": [
+      "CMS Build and Customization",
+      "Custom Plug-in Development",
+      "Enterprise Website Delivery"
+    ],
+    "example": "An editor needs scheduled localized content with a review step. Agree field validation and publishing roles before implementing the extension.",
+    "deliverable": "A CMS content model, extension scope and editor acceptance test.",
+    "owner": "The product owner approves acceptance criteria and scope. The technical lead approves architecture, release evidence and changes to production.",
+    "photo": "/confirmed-services/cms-and-custom-plug-in-development.jpg",
+    "alt": "An anonymous workstation between appointments"
+  },
+  "api-security-and-access-control": {
+    "title": "API Security and Authentication Services",
+    "group": "operate",
+    "workflow": [
+      "Authentication models",
+      "Rate limiting and access controls",
+      "Monitoring and key management"
+    ],
+    "example": "An internal endpoint supports both a read-only reporting client and a write-enabled integration. Document access needs and validate authorized and denied cases in staging.",
+    "deliverable": "An API access policy, permission matrix and defensive validation plan.",
+    "owner": "Your platform owner approves production access, maintenance windows, budgets and cutover or rollback decisions. The offshore lead maintains the validation evidence.",
+    "photo": "/confirmed-services/api-security-and-access-control.jpg",
+    "alt": "A practical bottleneck being resolved"
+  },
+  "cloud-migration-services": {
+    "title": "Cloud Migration Services for Web Applications",
+    "group": "operate",
+    "workflow": [
+      "Migration Assessment and Planning",
+      "Application Replatforming and Deployment",
+      "Post-Migration Release Support"
+    ],
+    "example": "An app depends on a cache and a scheduled worker. Run target-environment checks and agree the rollback trigger before the cutover rehearsal.",
+    "deliverable": "A cloud migration runbook with dependency inventory, staged checks and cutover gates.",
+    "owner": "Your platform owner approves production access, maintenance windows, budgets and cutover or rollback decisions. The offshore lead maintains the validation evidence.",
+    "photo": "/confirmed-services/cloud-migration-services.jpg",
+    "alt": "An informal walk-through in the working space"
+  },
+  "python-development-service": {
+    "title": "Offshore Python Developers from the Philippines | Developer Offshore",
+    "group": "build",
+    "workflow": [
+      "Python API & Backend Development",
+      "Node.js and Python Integration Support",
+      "Recruitment, Employment & Ongoing Developer Support"
+    ],
+    "example": "A reporting script fails when a supplier exports date fields in a different format. Add a documented input contract and a rejected-row record for review.",
+    "deliverable": "A Python delivery plan covering inputs, testing, ownership and release evidence.",
+    "owner": "The product owner approves acceptance criteria and scope. The technical lead approves architecture, release evidence and changes to production.",
+    "photo": "/confirmed-services/python-development-service.jpg",
+    "alt": "One person reviewing a routine correction"
+  },
+  "performance-optimization-services": {
+    "title": "Web Application Performance Tuning and Optimization",
+    "group": "operate",
+    "workflow": [
+      "Audit: Measure front-end and back-end bottlenecks such as page load, bundle size, render timing, and slow Node.js API endpoints",
+      "Optimization: Implement fixes in Next.js, React, Node.js, Shopify theme or WordPress code, including caching, asset and query tuning",
+      "Verification: Re-test with QA automation and report before/after metrics, with release support for safe deployment"
+    ],
+    "example": "A route slows after a new dashboard is published. Use the same workload and cache conditions to isolate the change before comparing a fix.",
+    "deliverable": "A repeatable performance baseline and change report with measured test conditions.",
+    "owner": "Your platform owner approves production access, maintenance windows, budgets and cutover or rollback decisions. The offshore lead maintains the validation evidence.",
+    "photo": "/confirmed-services/performance-optimization-services.jpg",
+    "alt": "A detail of the actual tools in use"
+  },
+  "offshore-cloud-cost-management-services": {
+    "title": "Offshore Cloud Cost Optimization and Resource Usage Reporting",
+    "group": "operate",
+    "workflow": [
+      "Cloud Resource Usage Reports covering compute, storage, and network spend by service and environment",
+      "Cost Optimization Plan with prioritized savings actions such as rightsizing, scheduling, and cleanup of idle resources",
+      "DevOps Implementation and Release Support to apply approved changes and monitor spend after release"
+    ],
+    "example": "Two environments have similar resource names but only one is business-critical. Tag them and validate usage with the owner before proposing adjustments.",
+    "deliverable": "A resource inventory and ranked cost review with assumptions for each proposal.",
+    "owner": "Your platform owner approves production access, maintenance windows, budgets and cutover or rollback decisions. The offshore lead maintains the validation evidence.",
+    "photo": "/images/stealth-agents-team.webp",
+    "alt": "Offshore colleagues collaborating on a software project"
+  },
+  "e-commerce-platform-development": {
+    "title": "E-commerce Platform Development with Shopify, Next.js and Node.js Engineers",
+    "group": "build",
+    "workflow": [
+      "Platform Fit: Shopify theme development, headless Next.js storefronts, and custom Node.js APIs",
+      "Build Process: discovery, design handoff, development sprints, QA automation, launch",
+      "Support: post-launch DevOps, release support, and ongoing developer staffing"
+    ],
+    "example": "A storefront needs different delivery rules for bulky products. Confirm merchant requirements and test the checkout and inventory path on staging.",
+    "deliverable": "A storefront scope, checkout acceptance checklist and handover notes.",
+    "owner": "The product owner approves acceptance criteria and scope. The technical lead approves architecture, release evidence and changes to production.",
+    "photo": "/images/stealth-agents-team-bacolod.jpg",
+    "alt": "Offshore colleagues collaborating on a software project"
+  },
+  "docker-kubernetes-containerization-services-outsourced": {
+    "title": "Outsourced Docker & Kubernetes Containerization and Deployment Support",
+    "group": "operate",
+    "workflow": [
+      "Containerization: Dockerfiles and image optimization for Node.js and Next.js applications",
+      "Orchestration: Helm charts, cluster deployment and environment configuration",
+      "Release operations: CI/CD pipelines, release support and ongoing DevOps assistance"
+    ],
+    "example": "A background worker must finish its job when a deployment replaces it. Define graceful shutdown and observe the rollout in a test environment first.",
+    "deliverable": "A container build and deployment plan with configuration ownership and rollout checks.",
+    "owner": "Your platform owner approves production access, maintenance windows, budgets and cutover or rollback decisions. The offshore lead maintains the validation evidence.",
+    "photo": "/confirmed-services/engineering-collaboration.jpg",
+    "alt": "Software developers working at their monitors"
+  },
+  "wordpress-error-and-outage-fixing": {
+    "title": "WordPress Critical Error and Site Down Fix Service",
+    "group": "operate",
+    "workflow": [
+      "Symptoms we diagnose (white screen, 500 error, admin lockout)",
+      "Root-cause fix process",
+      "Estimate and approval workflow"
+    ],
+    "example": "A site returns a server error after an extension update. Preserve the available logs, reproduce the issue in staging and agree scope before releasing a fix.",
+    "deliverable": "An incident summary, approved remediation plan and validation checklist.",
+    "owner": "Your platform owner approves production access, maintenance windows, budgets and cutover or rollback decisions. The offshore lead maintains the validation evidence.",
+    "photo": "/confirmed-services/project-planning.jpg",
+    "alt": "A software team reviewing a planning board"
+  }
+}

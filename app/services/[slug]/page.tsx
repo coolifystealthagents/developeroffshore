@@ -1,3 +1,4 @@
+import { confirmedOfferings, ConfirmedOffering } from '../confirmed-offerings';
 import { serviceEditorial } from '../editorial';
 import '../directory.css';
 import type { Metadata } from 'next';
@@ -23,11 +24,13 @@ const laneTags: Record<string, readonly string[]> = {
 };
 
 export function generateStaticParams() {
-  return fleetServices.map((service) => ({ slug: service.slug }));
+  return [...fleetServices.map((service) => ({ slug: service.slug })), ...Object.keys(confirmedOfferings).map((slug) => ({ slug }))];
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
+  const offering = confirmedOfferings[slug];
+  if (offering) return { title: offering.title, description: offering.deliverable, alternates: { canonical: `/services/${slug}` }, openGraph: { images: [{ url: offering.photo, alt: offering.alt }] } };
   const service = fleetServices.find((item) => item.slug === slug);
   if (!service) return { title: 'Not found' };
   const url = `${base}/services/${service.slug}`;
@@ -49,6 +52,8 @@ const rhythm = [
 
 export default async function Service({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  const offering = confirmedOfferings[slug];
+  if (offering) return <><Header/><main id="main-content" tabIndex={-1}><ConfirmedOffering offering={offering} /></main><Footer/></>;
   const service = fleetServices.find((item) => item.slug === slug);
   if (!service) notFound();
   const editorial = serviceEditorial[service.slug];
