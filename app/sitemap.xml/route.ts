@@ -9,7 +9,7 @@ type SitemapEntry = {
 
 const STATIC_ENTRIES: readonly SitemapEntry[] = [
   { path: '', lastModified: '2026-07-28' },
-  { path: '/services', lastModified: '2026-07-28' },
+  { path: '/services', lastModified: '2026-12-10' },
   { path: '/research', lastModified: '2026-07-28' },
   { path: '/contact-us', lastModified: '2026-10-19' },
   { path: '/about', lastModified: '2026-10-19' },
@@ -18,7 +18,7 @@ const STATIC_ENTRIES: readonly SitemapEntry[] = [
   { path: '/cancellation', lastModified: '2026-07-28' },
 ] as const;
 
-const SERVICES_LAST_MODIFIED = '2026-07-28';
+const SERVICES_LAST_MODIFIED = '2026-12-10';
 const ALTERNATIVES_LAST_MODIFIED = '2026-07-29';
 
 function latestDate(dates: readonly (string | undefined)[], fallback: string): string {

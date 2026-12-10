@@ -1,0 +1,12 @@
+.dev-directory-jumps { display: flex; flex-wrap: wrap; gap: .8rem 1.4rem; padding-block: 1rem; }
+.dev-directory-jumps a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
+.dev-lane-group { border-top: 1px solid currentColor; padding-block: clamp(1.2rem, 4vw, 3rem); }
+.dev-lane-group > h3 { font-size: clamp(1.4rem, 3vw, 2.4rem); margin: 0 0 1rem; }
+.dev-lane-group .dx-lane-copy h4 { font-size: clamp(1.1rem, 2vw, 1.45rem); margin: 0; }
+.dx-lane-thumb.dev-photo { display: block; padding: 0; overflow: hidden; }
+.dx-lane-thumb.dev-photo img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.dev-handoff { padding-block: clamp(1.4rem, 4vw, 3.8rem); }
+.dev-handoff p { max-width: 68ch; line-height: 1.65; }
+.dev-faq .sp-faq-grid { display: block; }
+.dev-faq .sp-faq-grid > div:first-child { text-align: center; }
+.dev-faq .sp-faq-list { max-width: 49rem; margin: 1rem auto 0; }

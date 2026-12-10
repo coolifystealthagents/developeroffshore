@@ -1,3 +1,5 @@
+import { serviceEditorial, serviceGroups } from './editorial';
+import './directory.css';
 import type { CSSProperties } from 'react';
 import type { Metadata } from 'next';
 import { Header, Footer, CTA, JsonLd, PageHero, SectionHead } from '../components';
@@ -90,7 +92,7 @@ export default function Services() {
         <JsonLd data={graph} />
         <PageHero
           eyebrow="Service catalog"
-          title={<>Choose a focused engineering lane, not a vague extra pair of hands.</>}
+          title={<>Find the right engineering support</>}
           lead="Match a developer to the stack, evidence, schedule, and approval boundary your team can support. Each lane explains the inputs, work, controls, and first-week outcome."
           breadcrumb={<><a href="/">Home</a><span>/</span><span>Services</span></>}
           actions={<><a className="dx-btn" href="#service-catalog">Explore the lanes ↗</a><a className="dx-btn dx-btn--ghost" href="/contact-us">Discuss your backlog</a></>}
@@ -126,8 +128,13 @@ export default function Services() {
               title={<>Ten ways to add focused software capacity.</>}
               copy="Select a lane to see the audience, inputs, deliverables, workflow, controls, boundaries, and a practical first week."
             />
-            <div className="dx-lanes">
-              {fleetServices.map((service, index) => (
+            <nav className="dev-directory-jumps" aria-label="Engineering categories">
+              {serviceGroups.map(([id, title]) => <a key={id} href={`#${id}`}>{title}</a>)}
+            </nav>
+            {serviceGroups.map(([id, title, slugs]) => <section className="dev-lane-group" key={id} id={id} aria-labelledby={`${id}-title`}>
+              <h3 id={`${id}-title`}>{title}</h3>
+              <div className="dx-lanes">
+              {fleetServices.filter(({ slug }) => slugs.some((value) => value === slug)).map((service, index) => (
                 <a
                   className="dx-lane-card"
                   href={`/services/${service.slug}`}
@@ -137,16 +144,17 @@ export default function Services() {
                   data-reveal
                   style={{ '--dx-delay': `${(index % 2) * 50}ms` } as CSSProperties}
                 >
-                  <div className="dx-lane-thumb"><LaneVisual slug={service.slug} /></div>
+                  <div className="dx-lane-thumb dev-photo"><img src={serviceEditorial[service.slug].photo.src} alt="" width="900" height="600" loading="lazy" /></div>
                   <div className="dx-lane-copy">
-                    <h3>{service.title}</h3>
+                    <h4>{service.title}</h4>
                     <p>{service.desc}</p>
                     <span className="dx-tags">{tags[service.slug]?.map((tag) => <span key={tag}>{tag}</span>)}</span>
                   </div>
                   <span className="dx-lane-arrow" aria-hidden="true">↗</span>
                 </a>
               ))}
-            </div>
+              </div>
+            </section>)}
           </div>
         </section>
 

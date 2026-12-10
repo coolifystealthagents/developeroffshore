@@ -1,3 +1,5 @@
+import { serviceEditorial } from '../editorial';
+import '../directory.css';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { Header, Footer, CTA, JsonLd } from '../../components';
@@ -6,19 +8,6 @@ import { site } from '../../data';
 import { LaneVisual } from '../../lane-visual';
 
 const base = `https://${site.domain.toLowerCase()}`;
-
-const serviceImages: Record<string, { src: string; alt: string }> = {
-  'next-js-application-development': { src: '/icons/getillustrations/sharpie-ui-design-icons-svg/frontend-development.svg', alt: 'Browser interface and code illustration for Next.js application development' },
-  'react-frontend-development': { src: '/illustrations/getillustrations/drawink-startup-illustrations-svg/developer-pilot-collaboration.svg', alt: 'Developer collaboration illustration for React interface delivery' },
-  'node-js-api-development': { src: '/icons/getillustrations/sharpie-ui-design-icons-svg/backend-development.svg', alt: 'Connected backend services illustration for Node.js API development' },
-  'shopify-theme-development': { src: '/visuals/launch-roadmap.svg', alt: 'Controlled preview and launch roadmap for Shopify theme development' },
-  'wordpress-engineering': { src: '/icons/getillustrations/sharpie-ui-design-icons-svg/backend-systems.svg', alt: 'Content and backend systems illustration for WordPress engineering' },
-  'qa-automation-engineering': { src: '/icons/getillustrations/sharpie-ui-design-icons-svg/qa-testing.svg', alt: 'Quality assurance checklist illustration for automated testing' },
-  'devops-release-support': { src: '/icons/getillustrations/sharpie-ui-design-icons-svg/devops-support.svg', alt: 'Deployment pipeline illustration for DevOps release support' },
-  'data-pipeline-development': { src: '/visuals/operations-dashboard.svg', alt: 'Traceable data operations dashboard with quality checks' },
-  'mobile-app-development': { src: '/icons/getillustrations/sharpie-ui-design-icons-svg/delivery-tools.svg', alt: 'Device delivery tools illustration for mobile application development' },
-  'legacy-application-maintenance': { src: '/illustrations/getillustrations/inkdex-saas-illustrations-svg/offshore-developer.svg', alt: 'Developer maintaining an established software application' },
-};
 
 const laneTags: Record<string, readonly string[]> = {
   'next-js-application-development': ['Next.js', 'App Router', 'TypeScript'],
@@ -42,7 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const service = fleetServices.find((item) => item.slug === slug);
   if (!service) return { title: 'Not found' };
   const url = `${base}/services/${service.slug}`;
-  const image = serviceImages[service.slug] || serviceImages['next-js-application-development'];
+  const image = serviceEditorial[service.slug].photo;
   return {
     title: service.title,
     description: service.desc,
@@ -62,6 +51,7 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
   const { slug } = await params;
   const service = fleetServices.find((item) => item.slug === slug);
   if (!service) notFound();
+  const editorial = serviceEditorial[service.slug];
   const url = `${base}/services/${service.slug}`;
   const related = fleetServices.filter((item) => item.slug !== service.slug).slice(0, 3);
   const graph = {
@@ -97,7 +87,7 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
               </div>
             </div>
             <figure className="dx-detail-visual" data-tilt data-tilt-strength="4">
-              <div className="dx-lane-thumb"><LaneVisual slug={service.slug} variant="panel" /></div>
+              <div className="dx-lane-thumb dev-photo"><img src={editorial.photo.src} alt={editorial.photo.alt} width="1200" height="800" fetchPriority="high" /></div>
               <figcaption>{service.outcomes[0]} · {service.outcomes[1]}</figcaption>
             </figure>
           </div>
@@ -118,7 +108,7 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
             <a href="#lane">Inside the lane</a>
             <a href="#rhythm">Workflow</a>
             <a href="#controls">Controls</a>
-            <a href="#questions">Questions</a>
+            <a href="#tech-handoff">Handoff</a><a href="#questions">Questions</a>
             <a href="#related">Related</a>
             <a className="dx-service-nav-cta" href="/contact-us">Scope this lane ↗</a>
           </div>
@@ -225,7 +215,10 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
           </div>
         </section>
 
-        <section className="dx-container sp-faq" id="questions">
+        <section className="dx-container dev-handoff" id="tech-handoff">
+          <h2>{editorial.title}</h2><p>{editorial.handoff}</p><a className="dx-btn" href="/contact-us">Review your delivery lane</a>
+        </section>
+        <section className="dx-container sp-faq dev-faq" id="questions">
           <div className="sp-faq-grid">
             <div data-reveal>
               <p className="dx-eyebrow">Questions teams ask</p>
