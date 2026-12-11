@@ -94,7 +94,7 @@ export function ConfirmedOffering({ offering }: { offering: Offering }) {
     <section id="offering-handoff" className="confirmed-band">
       <h2>The handoff your team can review</h2><p>{offering.deliverable}</p><h3>Who owns the decision</h3><p>{offering.owner}</p>
     </section>
-    <section id="offering-faq" className="confirmed-band confirmed-faq">
+    <ScopeExample id={offering.editorial?.heading ?? offering.title}/><section id="offering-faq" className="confirmed-band confirmed-faq">
       <h2>Questions before starting</h2>
       {questions.map(({ question, answer }) => (
         <details key={question}><summary>{question}</summary><p>{answer}</p></details>
@@ -108,3 +108,4 @@ export function ConfirmedOffering({ offering }: { offering: Offering }) {
     </footer>
   </article>;
 }
+import ScopeExample from "./ScopeExample";
