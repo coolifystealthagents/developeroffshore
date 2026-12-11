@@ -11,7 +11,39 @@
     "deliverable": "A team onboarding plan, responsibility matrix and feedback cadence.",
     "owner": "The customer owns the roadmap, role selection, access and performance decisions. The delivery lead coordinates onboarding and documents ownership.",
     "photo": "/confirmed-services/dedicated-offshore-development-team.jpg",
-    "alt": "A brief question between two colleagues"
+    "alt": "A brief question between two colleagues",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Define owning teams, repositories, overlap hours and review authority. Choose three representative tickets covering normal delivery, review and an exception.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Use existing review and delivery tools and define who makes architecture, access and release decisions. Keep work and review ownership visible even when contributors work different hours."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Return onboarding access, pull-request ownership and a delivery checklist with reviewer assignments.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "One developer needs access to a billing integration that the in-house owner maintains. Keep the access request scoped to the agreed work and retain the in-house approval.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   },
   "offshore-hr-and-employment-services": {
     "title": "Offshore staffing and employment coordination",
@@ -74,7 +106,39 @@
     "deliverable": "A hiring stage plan and first-week onboarding checklist for a Philippines-based placement.",
     "owner": "The customer owns the roadmap, role selection, access and performance decisions. The delivery lead coordinates onboarding and documents ownership.",
     "photo": "/confirmed-services/hire-offshore-developers-philippines.jpg",
-    "alt": "Someone retrieving an item from its normal storage"
+    "alt": "Someone retrieving an item from its normal storage",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Build the role brief from the actual codebase, required collaboration hours, seniority and review responsibilities. Identify how the client will assess a work sample.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Use existing review and delivery tools and define who makes architecture, access and release decisions. Keep work and review ownership visible even when contributors work different hours."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Return a role scorecard, candidate evidence and onboarding dependencies. The employer owns hiring decisions.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "Several candidates match the languages but differ in production support experience. Capture comparable evidence against the role brief for the hiring team.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   },
   "custom-web-application-development": {
     "title": "Custom Web Application Development",
@@ -88,7 +152,39 @@
     "deliverable": "A feature and acceptance plan with staged review, walkthrough and handover notes.",
     "owner": "The product owner approves acceptance criteria and scope. The technical lead approves architecture, release evidence and changes to production.",
     "photo": "/confirmed-services/custom-web-application-development.jpg",
-    "alt": "A field note or paper worklist being updated"
+    "alt": "A field note or paper worklist being updated",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Map users, workflows, data ownership, accessibility and release requirements before building. Agree on the first complete path a user needs to finish.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Confirm how the user completes the feature, where data is validated and how errors should appear. Treat accessibility, empty states and accepted input constraints as part of the review."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Deliver working code, tested states and a documented release and rollback path for the client's application owner.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "A form initially assumes every request has a known account, but a new user may start without one. Validate that case with the owner before finalizing the workflow.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   },
   "mern-stack-development-services": {
     "title": "MERN Stack Development Services from Offshore Philippine Engineers",
@@ -102,7 +198,39 @@
     "deliverable": "A MERN architecture outline with data flows, sprint scope and test plan.",
     "owner": "The product owner approves acceptance criteria and scope. The technical lead approves architecture, release evidence and changes to production.",
     "photo": "/confirmed-services/mern-stack-development-services.jpg",
-    "alt": "Checking a discrepancy against a second source"
+    "alt": "Checking a discrepancy against a second source",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Confirm the current data model, React routes, API access boundaries and deployment conventions for the application. Define how the first feature will be accepted.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Confirm how the user completes the feature, where data is validated and how errors should appear. Treat accessibility, empty states and accepted input constraints as part of the review."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Return a reviewed change set with consistent UI, API and schema behavior, plus release notes and test evidence.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "A form accepts a value the API rejects when it reaches a stricter schema rule. Align validation and capture the expected error behavior in tests.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   },
   "cms-and-custom-plug-in-development": {
     "title": "JavaScript CMS and Plug-in Development",
@@ -165,7 +293,39 @@
     "deliverable": "An API access policy, permission matrix and defensive validation plan.",
     "owner": "Your platform owner approves production access, maintenance windows, budgets and cutover or rollback decisions. The offshore lead maintains the validation evidence.",
     "photo": "/confirmed-services/api-security-and-access-control.jpg",
-    "alt": "A practical bottleneck being resolved"
+    "alt": "A practical bottleneck being resolved",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Review the authorized API's intended roles, endpoints, identity configuration and logging requirements. Agree on expected allowed and denied interactions for each role.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Record the current state and recovery procedure before deployment changes. Review the impact on dependencies, health checks, monitoring and rollback with the owner."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Return an access matrix, remediation notes and permission tests. The system owner approves changes to roles, secrets and rollout.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "A support role can see a case summary but should receive no restricted fields. Verify the intended output with the owner and add defensive tests for both roles.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   },
   "cloud-migration-services": {
     "title": "Cloud Migration Services for Web Applications",
@@ -179,7 +339,39 @@
     "deliverable": "A cloud migration runbook with dependency inventory, staged checks and cutover gates.",
     "owner": "Your platform owner approves production access, maintenance windows, budgets and cutover or rollback decisions. The offshore lead maintains the validation evidence.",
     "photo": "/confirmed-services/cloud-migration-services.jpg",
-    "alt": "An informal walk-through in the working space"
+    "alt": "An informal walk-through in the working space",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Inventory environment dependencies, account boundaries, storage, configuration and expected downtime. Agree on continuity, monitoring and rollback before moving traffic.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Record the current state and recovery procedure before deployment changes. Review the impact on dependencies, health checks, monitoring and rollback with the owner."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Provide inventory, validation evidence and the approved migration sequence, with named rollback and monitoring owners.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "A scheduled job is still sending data to the old environment during validation. Keep the job disabled in the new copy until the owning team chooses the handover point.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   },
   "python-development-service": {
     "title": "Offshore Python Developers from the Philippines | Developer Offshore",
@@ -193,7 +385,39 @@
     "deliverable": "A Python delivery plan covering inputs, testing, ownership and release evidence.",
     "owner": "The product owner approves acceptance criteria and scope. The technical lead approves architecture, release evidence and changes to production.",
     "photo": "/confirmed-services/python-development-service.jpg",
-    "alt": "One person reviewing a routine correction"
+    "alt": "One person reviewing a routine correction",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Define data inputs, behavior, failure cases and how the code runs and is maintained. Pick representative fixtures that the owner can share safely.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Confirm how the user completes the feature, where data is validated and how errors should appear. Treat accessibility, empty states and accepted input constraints as part of the review."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Deliver readable changes with tests, input coverage and run instructions for the team maintaining the Python code.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "A file contains recognizable data but misses a required column. Return a clear validation error and keep accepted records separate according to agreed rules.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   },
   "performance-optimization-services": {
     "title": "Web Application Performance Tuning and Optimization",
@@ -207,7 +431,39 @@
     "deliverable": "A repeatable performance baseline and change report with measured test conditions.",
     "owner": "Your platform owner approves production access, maintenance windows, budgets and cutover or rollback decisions. The offshore lead maintains the validation evidence.",
     "photo": "/confirmed-services/performance-optimization-services.jpg",
-    "alt": "A detail of the actual tools in use"
+    "alt": "A detail of the actual tools in use",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Pick the user interaction, test conditions and measurement method up front. Compare similar datasets and devices before interpreting latency or resource usage differences.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Record the current state and recovery procedure before deployment changes. Review the impact on dependencies, health checks, monitoring and rollback with the owner."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Provide before-and-after evidence, changes and tradeoffs under reproducible conditions for engineering review.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "A test becomes quicker after a warm-cache run while first visits remain slow. Record both measurements and target the slow path that affects users.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   },
   "offshore-cloud-cost-management-services": {
     "title": "Offshore Cloud Cost Optimization and Resource Usage Reporting",
@@ -221,7 +477,39 @@
     "deliverable": "A resource inventory and ranked cost review with assumptions for each proposal.",
     "owner": "Your platform owner approves production access, maintenance windows, budgets and cutover or rollback decisions. The offshore lead maintains the validation evidence.",
     "photo": "/images/stealth-agents-team.webp",
-    "alt": "Offshore colleagues collaborating on a software project"
+    "alt": "Offshore colleagues collaborating on a software project",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Confirm the accounts, reporting dates, allocation tags and approved cost data source. Document owners before assigning cost changes or rightsizing work.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Record the current state and recovery procedure before deployment changes. Review the impact on dependencies, health checks, monitoring and rollback with the owner."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Return a dated cost breakdown with ownership notes, proposed actions and assumptions. The client controls commitments and infrastructure changes.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "A service appears unowned in the billing export but supports a quarterly batch job. Validate its role and review the proposal before changing capacity.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   },
   "e-commerce-platform-development": {
     "title": "E-commerce Platform Development with Shopify, Next.js and Node.js Engineers",
@@ -235,7 +523,39 @@
     "deliverable": "A storefront scope, checkout acceptance checklist and handover notes.",
     "owner": "The product owner approves acceptance criteria and scope. The technical lead approves architecture, release evidence and changes to production.",
     "photo": "/images/stealth-agents-team-bacolod.jpg",
-    "alt": "Offshore colleagues collaborating on a software project"
+    "alt": "Offshore colleagues collaborating on a software project",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Map product, cart, checkout, stock and fulfillment ownership. Confirm platform rules, integration boundaries, test payment configuration and acceptance scenarios.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Confirm how the user completes the feature, where data is validated and how errors should appear. Treat accessibility, empty states and accepted input constraints as part of the review."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Return tested buying paths, integration records and a release checklist. Merchant owners approve price, tax and fulfillment policy.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "An order combines ready-stock items with a delayed item. Define the approved checkout and fulfillment behavior before changing how availability is shown.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   },
   "docker-kubernetes-containerization-services-outsourced": {
     "title": "Outsourced Docker & Kubernetes Containerization and Deployment Support",
@@ -249,7 +569,39 @@
     "deliverable": "A container build and deployment plan with configuration ownership and rollout checks.",
     "owner": "Your platform owner approves production access, maintenance windows, budgets and cutover or rollback decisions. The offshore lead maintains the validation evidence.",
     "photo": "/confirmed-services/engineering-collaboration.jpg",
-    "alt": "Software developers working at their monitors"
+    "alt": "Software developers working at their monitors",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Confirm build and runtime requirements, deployment target, monitoring and authorized environment access. Identify stateful data and configuration external to the container.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Record the current state and recovery procedure before deployment changes. Review the impact on dependencies, health checks, monitoring and rollback with the owner."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Return container manifests, validation results and operating notes, with changes reviewed by the platform owner.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "A service appears healthy until the first request requires a backend dependency. Add the agreed readiness behavior and test a rolling update in the approved environment.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   },
   "wordpress-error-and-outage-fixing": {
     "title": "WordPress Critical Error and Site Down Fix Service",
@@ -263,7 +615,39 @@
     "deliverable": "An incident summary, approved remediation plan and validation checklist.",
     "owner": "Your platform owner approves production access, maintenance windows, budgets and cutover or rollback decisions. The offshore lead maintains the validation evidence.",
     "photo": "/confirmed-services/project-planning.jpg",
-    "alt": "A software team reviewing a planning board"
+    "alt": "A software team reviewing a planning board",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Collect authorized error logs, recent changes, backups and the client's deployment runbook. Start with approved evidence and reproduce on a safe copy when possible.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Record the current state and recovery procedure before deployment changes. Review the impact on dependencies, health checks, monitoring and rollback with the owner."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Return diagnosis, tested correction and recovery notes. The site owner controls live changes and downtime windows.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "A plugin update coincides with a failing form. Isolate the change in a preview and confirm the normal form path before recommending a release.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   },
   "wordpress-content-and-layout-changes": {
     "title": "WordPress Content Updates and Layout Fixes",
@@ -287,7 +671,39 @@
         "question": "What should the editor review?",
         "answer": "Review the draft copy, links, image crop, keyboard order and small-screen layout using the staging URL."
       }
-    ]
+    ],
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Identify the existing templates or editor blocks, approved copy, media and typical viewport sizes. Establish which pages, reusable blocks and theme files are in scope.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Confirm how the user completes the feature, where data is validated and how errors should appear. Treat accessibility, empty states and accepted input constraints as part of the review."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Return a reviewed page update with desktop and mobile previews, checked links and any affected reusable elements identified.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "A reusable layout block is shared by another page. Confirm scope before applying a change to the shared version.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   },
   "mobile-app-maintenance-services": {
     "title": "Mobile App Maintenance and Release Support",
@@ -311,7 +727,39 @@
         "question": "Who approves an update for the app stores?",
         "answer": "Your release owner approves the signed build, store submission and rollout timing. The team packages the evidence and handles the agreed engineering steps."
       }
-    ]
+    ],
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Map supported versions, crash evidence, device coverage and release ownership. Start from a reproducible behavior in an approved environment.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Record the current state and recovery procedure before deployment changes. Review the impact on dependencies, health checks, monitoring and rollback with the owner."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Return a fix with tested device and state combinations, rollout notes and known limitations.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "A bug affects returning users on one app version but fresh installs work. Reproduce both upgrade and fresh paths before deciding on the correction.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   },
   "react-developers-with-a-lead": {
     "title": "Managed React Developers with Lead Oversight",
@@ -335,7 +783,39 @@
         "question": "How is review time coordinated?",
         "answer": "Agree a shared working window and record design decisions and open questions on the relevant pull request for asynchronous review."
       }
-    ]
+    ],
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Clarify component conventions, test expectations, code-review responsibilities and the lead's authority. Start with an agreed feature slice.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Use existing review and delivery tools and define who makes architecture, access and release decisions. Keep work and review ownership visible even when contributors work different hours."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Return reviewed React changes, test evidence and an owner for remaining integration tasks.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "A developer proposes an interface change that affects more screens than the assigned feature. The lead documents the dependencies and asks the owner to confirm scope.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   },
   "ai-features-in-react-apps": {
     "title": "AI Chat and Search Integration for React Applications",
@@ -359,7 +839,39 @@
         "question": "What happens when there is no reliable answer?",
         "answer": "Agree a clear fallback such as source links, a request for clarification or a route to a human reviewer. Test the fallback before release."
       }
-    ]
+    ],
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Agree the user task, permitted data, approval boundaries, dependency and expected failure handling. Build evaluation cases for ordinary, uncertain and rejected outputs.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Confirm how the user completes the feature, where data is validated and how errors should appear. Treat accessibility, empty states and accepted input constraints as part of the review."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Return a tested UI with supported data flow, review behavior and examples of limitations. The client owns provider and data approvals.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "A response lacks evidence needed for a user decision. Show the expected fallback state and keep the approval step with the user.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   },
   "offshore-legacy-system-integration": {
     "title": "Offshore Legacy System Integration Services",
@@ -383,7 +895,39 @@
         "question": "What should operations see when the feed stops?",
         "answer": "Agree an observable status, a safe display for stale records, and the team responsible for restoring or replaying the feed."
       }
-    ]
+    ],
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Inventory the existing data interfaces, record identifiers, update cadence and system owners. Define how failures are logged and replayed.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Name the source of truth on both sides and document how retries, rejected records and interrupted runs will be handled. Verify representative cases against the existing authorized interfaces."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Return field mapping, integration tests and a recovery procedure with assigned maintenance owners.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "An old system emits a record with an empty field the downstream system requires. Quarantine the individual event for review instead of silently assigning a default.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   },
   "offshore-crm-data-migration": {
     "title": "CRM Data Migration & Cleanup for HubSpot and Other CRMs",
@@ -407,7 +951,39 @@
         "question": "What proves the new CRM is ready?",
         "answer": "Compare counts and sampled field values, then validate important relationships and exception handling with the CRM administrator before sign-off."
       }
-    ]
+    ],
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Map records, relationships, deduplication rules and opt-out fields from source to target. Use a limited, approved dry run before live import.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Name the source of truth on both sides and document how retries, rejected records and interrupted runs will be handled. Verify representative cases against the existing authorized interfaces."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Return count reconciliations, failed rows and data-owner decisions before approving the final migration.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "Two contacts share the same name but have different account and consent history. Retain external IDs and ask the data owner to resolve the possible duplicate.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   },
   "offshore-embedded-systems-testing": {
     "title": "Embedded Software Testing & QA Automation Support",
@@ -431,7 +1007,39 @@
         "question": "How do you distinguish bench issues from product defects?",
         "answer": "Record the harness, device and configuration, then repeat the check on a second approved setup when available before assigning the finding."
       }
-    ]
+    ],
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Define the approved test setup, firmware and board versions, test procedure and measurable acceptance criteria. Allocate representative normal and fault conditions.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Confirm how the user completes the feature, where data is validated and how errors should appear. Treat accessibility, empty states and accepted input constraints as part of the review."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Return a traceable test matrix, version records and verified exceptions. Engineering owns changes and release acceptance.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "A test result changes when the device wakes from low power instead of starting fresh. Capture the two sequences and share reproducible observations with engineering.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   },
   "api-documentation": {
     "title": "Developer-Friendly API Documentation",
@@ -455,7 +1063,39 @@
         "question": "How are example requests checked?",
         "answer": "Use sanitized data and staging access to verify successful and expected error responses. Keep production credentials and records out of examples."
       }
-    ]
+    ],
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Identify public or internal API audiences, supported versions, sample inputs and error behavior. Verify examples against the approved implementation.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Name the source of truth on both sides and document how retries, rejected records and interrupted runs will be handled. Verify representative cases against the existing authorized interfaces."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Return reviewed endpoint docs, working examples, test notes and a versioned change record.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "An old example sends a field that is now optional. Update the example and explain default behavior after confirming it with the API owner.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   },
   "offshore-database-migration-services": {
     "title": "Offshore Database Migration and Cutover Planning",
@@ -479,7 +1119,39 @@
         "question": "What if validation finds missing rows?",
         "answer": "Keep the migration in review, record differences and follow the approved hold or rollback criteria before redirecting traffic."
       }
-    ]
+    ],
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Inventory schemas, constraints, row counts, dependencies and acceptable downtime. Practice the transformation on approved data and agree rollback conditions.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Name the source of truth on both sides and document how retries, rejected records and interrupted runs will be handled. Verify representative cases against the existing authorized interfaces."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Return migration scripts, totals, integrity results and cutover or rollback instructions for the owner.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "A target schema rejects historical rows without an expected relationship. Preserve rejected IDs and let the data owner decide how to resolve the records.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   },
   "offshore-crm-customization-services": {
     "title": "Offshore CRM Customization and Workflow Development",
@@ -503,7 +1175,39 @@
         "question": "Who maintains the new workflow?",
         "answer": "The CRM administrator gets the trigger and field definitions, affected roles, testing evidence and the steps for changing or reversing it."
       }
-    ]
+    ],
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Confirm existing objects, role permissions, status rules and which integrations use the affected fields. Document the intended workflow change with approved examples.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Name the source of truth on both sides and document how retries, rejected records and interrupted runs will be handled. Verify representative cases against the existing authorized interfaces."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Return a tested configuration, validation rules and deployment notes with the CRM owner's approval.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "A new required field breaks an existing import path. Test both manual entry and the approved integration before publishing the change.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   },
   "offshore-erp-implementation-services": {
     "title": "Offshore ERP Implementation and Customization",
@@ -527,6 +1231,38 @@
         "question": "What does the ERP handoff contain?",
         "answer": "Expect a configuration and integration map, scenario results, reconciliation evidence, cutover steps and named support owners."
       }
-    ]
+    ],
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree the engineering task and access",
+          "paragraphs": [
+            "Set module scope, source data owners, required approvals and representative transactions. Plan a pilot with end-to-end checks before expanding it.",
+            "Scope the first delivery around a concrete user or operational outcome. Record the repository and environment involved, expected interfaces and who owns release decisions. Use existing build instructions and approved data, and agree on evidence that will show the change works in both the normal path and a likely exception.",
+            "Name the source of truth on both sides and document how retries, rejected records and interrupted runs will be handled. Verify representative cases against the existing authorized interfaces."
+          ]
+        },
+        {
+          "heading": "Define what another engineer can verify",
+          "paragraphs": [
+            "Return a tested process map, validation evidence and open decisions for readiness and rollout approval.",
+            "A usable handoff includes the version that was tested, the conditions under which it was tested and the path for checking it again. Report open questions about dependencies, ownership or deployment beside the implementation. Agree who confirms readiness and which conditions would stop rollout or require recovery."
+          ]
+        },
+        {
+          "heading": "Test the path where the expected input changes",
+          "paragraphs": [
+            "An inventory adjustment posts correctly but does not reconcile with the expected report. Record the difference and route it to the finance and implementation owners.",
+            "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the team begin with a limited technical assignment?",
+          "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
+        }
+      ]
+    }
   }
 }
