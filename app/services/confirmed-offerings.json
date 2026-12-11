@@ -137,7 +137,8 @@
           "question": "Can the team begin with a limited technical assignment?",
           "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
         }
-      ]
+      ],
+      "heading": "Offshore Developers in the Philippines"
     }
   },
   "custom-web-application-development": {
@@ -229,7 +230,8 @@
           "question": "Can the team begin with a limited technical assignment?",
           "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
         }
-      ]
+      ],
+      "heading": "Offshore MERN Stack Development"
     }
   },
   "cms-and-custom-plug-in-development": {
@@ -416,7 +418,8 @@
           "question": "Can the team begin with a limited technical assignment?",
           "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
         }
-      ]
+      ],
+      "heading": "Offshore Python Development"
     }
   },
   "performance-optimization-services": {
@@ -554,7 +557,8 @@
           "question": "Can the team begin with a limited technical assignment?",
           "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
         }
-      ]
+      ],
+      "heading": "Ecommerce Platform Development"
     }
   },
   "docker-kubernetes-containerization-services-outsourced": {
@@ -600,7 +604,8 @@
           "question": "Can the team begin with a limited technical assignment?",
           "answer": "Yes. An independently reviewable feature or maintenance task gives both teams a way to confirm source access, test expectations, collaboration and deployment ownership before expanding delivery."
         }
-      ]
+      ],
+      "heading": "Docker and Kubernetes Deployment Support"
     }
   },
   "wordpress-error-and-outage-fixing": {
