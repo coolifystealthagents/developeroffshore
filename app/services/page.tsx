@@ -1,4 +1,4 @@
-import { ConfirmedDirectory } from './confirmed-offerings';
+import { confirmedOfferings } from './confirmed-offerings';
 import { serviceEditorial, serviceGroups } from './editorial';
 import './directory.css';
 import type { CSSProperties } from 'react';
@@ -25,6 +25,11 @@ export const metadata: Metadata = {
   },
 };
 
+const catalog = [
+  ...fleetServices.map(service => ({slug:service.slug, title:service.title, description:service.desc, photo:serviceEditorial[service.slug].photo.src, group:serviceGroups.find(([, , slugs]) => slugs.some(slug => slug === service.slug))?.[0] || 'application-engineering'})),
+  ...Object.entries(confirmedOfferings).map(([slug, service]) => ({slug, title:service.title, description:service.deliverable, photo:service.photo, group:service.group})),
+];
+const directoryGroups = [...serviceGroups.map(([id,title])=>[id,title]), ['teams','Engineering teams'], ['build','Product engineering'], ['operate','Platform and maintenance'], ['integrate','Business systems and data']];
 const graph = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -33,8 +38,8 @@ const graph = {
       '@type': 'ItemList',
       '@id': `${url}#services`,
       name: 'Philippines-based software development services',
-      numberOfItems: fleetServices.length,
-      itemListElement: fleetServices.map((service, index) => ({
+      numberOfItems: catalog.length,
+      itemListElement: catalog.map((service, index) => ({
         '@type': 'ListItem',
         position: index + 1,
         name: service.title,
@@ -125,17 +130,17 @@ export default function Services() {
         <section className="dx-section dx-section--white" id="service-catalog">
           <div className="dx-container">
             <SectionHead
-              eyebrow="Ten delivery lanes"
-              title={<>Ten ways to add focused software capacity.</>}
+              eyebrow="Service directory"
+              title={<>Explore engineering services.</>}
               copy="Select a lane to see the audience, inputs, deliverables, workflow, controls, boundaries, and a practical first week."
             />
             <nav className="dev-directory-jumps" aria-label="Engineering categories">
-              {serviceGroups.map(([id, title]) => <a key={id} href={`#${id}`}>{title}</a>)}
+              {directoryGroups.map(([id, title]) => <a key={id} href={`#${id}`}>{title}</a>)}
             </nav>
-            {serviceGroups.map(([id, title, slugs]) => <section className="dev-lane-group" key={id} id={id} aria-labelledby={`${id}-title`}>
+            {directoryGroups.map(([id, title]) => <section className="dev-lane-group" key={id} id={id} aria-labelledby={`${id}-title`}>
               <h3 id={`${id}-title`}>{title}</h3>
               <div className="dx-lanes">
-              {fleetServices.filter(({ slug }) => slugs.some((value) => value === slug)).map((service, index) => (
+              {catalog.filter(service => service.group === id).map((service, index) => (
                 <a
                   className="dx-lane-card"
                   href={`/services/${service.slug}`}
@@ -145,10 +150,10 @@ export default function Services() {
                   data-reveal
                   style={{ '--dx-delay': `${(index % 2) * 50}ms` } as CSSProperties}
                 >
-                  <div className="dx-lane-thumb dev-photo"><img src={serviceEditorial[service.slug].photo.src} alt="" width="900" height="600" loading="lazy" /></div>
+                  <div className="dx-lane-thumb dev-photo"><img src={service.photo} alt="" width="900" height="600" loading="lazy" /></div>
                   <div className="dx-lane-copy">
                     <h4>{service.title}</h4>
-                    <p>{service.desc}</p>
+                    <p>{service.description}</p>
                     <span className="dx-tags">{tags[service.slug]?.map((tag) => <span key={tag}>{tag}</span>)}</span>
                   </div>
                   <span className="dx-lane-arrow" aria-hidden="true">↗</span>
@@ -222,7 +227,7 @@ export default function Services() {
           </div>
         </section>
 
-<ConfirmedDirectory />
+
             <CTA />
       </main>
       <Footer />
