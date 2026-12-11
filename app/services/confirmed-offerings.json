@@ -25,7 +25,42 @@
     "deliverable": "An employment coordination plan with role, reporting and escalation responsibilities.",
     "owner": "The customer owns the roadmap, role selection, access and performance decisions. The delivery lead coordinates onboarding and documents ownership.",
     "photo": "/confirmed-services/offshore-hr-and-employment-services.jpg",
-    "alt": "Following up on one missing piece"
+    "alt": "Following up on one missing piece",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Describe the recurring support work before launch",
+          "paragraphs": [
+            "Agree which team and which administrative queues are in scope. Typical inputs can include the approved onboarding checklist, named contacts, current administrative policies, and a standing place to track requests. Identify the employer, engagement owner, and the staff who can approve changes to the arrangement.",
+            "A developer can encounter staffing, schedule, or equipment questions while the technical lead is focused on delivery. The administrative point of contact can clarify routing, maintain records, and flag unresolved issues to the responsible owner. Separate individual case details from status summaries shared with delivery teams."
+          ]
+        },
+        {
+          "heading": "Set up onboarding and ongoing escalation",
+          "paragraphs": [
+            "Confirm onboarding dates, responsible reviewers, approval paths, and the systems used for records. Track setup and administrative questions by owner, status, and next action. Schedule agreed check-ins and share approved guidance about where team members should send routine requests.",
+            "For unresolved concerns, document what was reported, where the record is stored, who has accepted it, and when a follow-up is due. Review recurring administrative friction with the account owner, keeping decisions about employment, terms, legal matters, and individual cases with the authorized parties."
+          ]
+        },
+        {
+          "heading": "Example of a handoff after a start date changes",
+          "paragraphs": [
+            "An engineer’s approved start date moves after access and orientation requests have been opened. The coordinator updates the checklist and asks the account owner to confirm the revised date. Access and equipment owners receive the updated timing through the approved workflow. The technical lead receives a readiness summary, with any protected personal details held in the designated record.",
+            "The delivery team gets a maintained onboarding checklist, a contact and escalation map, and a list of unresolved administrative items with owners. Agree which summaries are useful on a regular cadence and how confidential issues should reach qualified owners."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who decides changes to employment terms or pay?",
+          "answer": "The authorized employer and qualified internal owner handle employment terms and decisions. The support role can route requests, collect authorized documents, and record their status."
+        },
+        {
+          "question": "Can administrative support replace a technical lead?",
+          "answer": "Keep technical requirements, coaching, and release decisions with the existing lead. Employee administration and project delivery can coordinate through a shared handoff with clear ownership."
+        }
+      ]
+    }
   },
   "hire-offshore-developers-philippines": {
     "title": "Dedicated Offshore Developers from the Philippines: Recruitment, Employment & Support",
@@ -81,7 +116,42 @@
     "deliverable": "A CMS content model, extension scope and editor acceptance test.",
     "owner": "The product owner approves acceptance criteria and scope. The technical lead approves architecture, release evidence and changes to production.",
     "photo": "/confirmed-services/cms-and-custom-plug-in-development.jpg",
-    "alt": "An anonymous workstation between appointments"
+    "alt": "An anonymous workstation between appointments",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Start with the publishing task that needs to improve",
+          "paragraphs": [
+            "Identify the content model and show the editors’ current workflow. A small custom extension might be appropriate when a native CMS feature cannot support a stable editorial requirement. Compare the available configuration and extension mechanisms before choosing a solution. Give the team approved content samples, expected editor roles, and the release owner.",
+            "Map dependencies on the theme, templates, content fields, import jobs, and existing integrations. Determine how editors will manage the new feature, which content must remain editable, and whether a version change affects production compatibility. Agree acceptance criteria under the client’s current design and accessibility practices."
+          ]
+        },
+        {
+          "heading": "Build and review changes in staging",
+          "paragraphs": [
+            "Use the supported CMS extension points and document configuration fields. Test both a normal editing flow and common exceptions such as missing optional data, an older entry, and a user with limited publishing permissions. Compare a rendered page on desktop and mobile and use current accessibility checks for the affected controls.",
+            "Plan data changes and rollout separately from the feature code. Give the owner a release checklist with the intended version, prerequisites, content or configuration steps, verification pages, and rollback decisions. Avoid relying on one production editor to remember a manual setup step."
+          ]
+        },
+        {
+          "heading": "Example of a reusable staff directory",
+          "paragraphs": [
+            "The business wants editors to maintain staff profiles and reuse them on department pages. The developer maps the profile fields and builds a staging view within the existing publishing system. Editors test adding a new profile, removing a listing from a department, and handling a missing photo. The owner then reviews the field definitions, listing layout, and the migration or rollback approach before rollout.",
+            "A useful handoff includes a staging demo, versioned source, editor instructions, test results, and a list of approvals or release dependencies. Record who will maintain the extension and where issues should be reported after launch."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Should this be a plug-in or a configuration change?",
+          "answer": "Start with CMS features the site already uses. Choose an extension when the existing publishing controls cannot meet the approved workflow and the owner accepts its maintenance cost."
+        },
+        {
+          "question": "What should the editors test?",
+          "answer": "Test representative permissions and the main create, update, publish, and removal flows. Include older or incomplete content that may already exist in production."
+        }
+      ]
+    }
   },
   "api-security-and-access-control": {
     "title": "API Security and Authentication Services",
