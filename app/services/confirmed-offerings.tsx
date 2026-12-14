@@ -64,7 +64,7 @@ export function ConfirmedOffering({ offering }: { offering: Offering }) {
   ];
   return <article className="confirmed-offering">
     <header className="confirmed-hero">
-      <div className="service-layout-title">
+      <div className="service-layout-title" data-service-masthead="engineering-brief">
         <Link href="/services#additional-services">All services</Link>
         <h1>{offering.editorial?.heading ?? offering.title}</h1></div><div><p>{offering.deliverable}</p>
         <Link className="confirmed-action" href="/contact-us">Discuss this workflow</Link>

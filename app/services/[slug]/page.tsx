@@ -79,7 +79,7 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
         <section className="dx-detail-hero">
           <div className="dx-pagehero-bg" aria-hidden="true" />
           <div className="dx-container dx-detail-grid">
-            <div className="service-layout-title">
+            <div className="service-layout-title" data-service-masthead="engineering-brief">
               <div className="dx-breadcrumb"><a href="/">Home</a><span>/</span><a href="/services">Services</a><span>/</span><span>{service.title}</span></div>
               <p className="dx-eyebrow">Philippines-based engineering support</p>
               <h1>{service.title}</h1></div><div className="dx-detail-copy">
