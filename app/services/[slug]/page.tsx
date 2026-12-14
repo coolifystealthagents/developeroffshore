@@ -1,3 +1,4 @@
+import { OperatingNotes } from "../OperatingNotes";
 import { confirmedOfferings, ConfirmedOffering } from '../confirmed-offerings';
 import { serviceEditorial } from '../editorial';
 import '../directory.css';
@@ -223,6 +224,7 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
         <section className="dx-container dev-handoff" id="tech-handoff">
           <h2>{editorial.title}</h2><p>{editorial.handoff}</p><a className="dx-btn" href="/contact-us">Review your delivery lane</a>
         </section>
+        <OperatingNotes slug={slug} className="dx-container dev-handoff" />
         <section className="dx-container sp-faq dev-faq" id="questions">
           <div className="sp-faq-grid">
             <div data-reveal>
