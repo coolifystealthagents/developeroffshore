@@ -79,10 +79,10 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
         <section className="dx-detail-hero">
           <div className="dx-pagehero-bg" aria-hidden="true" />
           <div className="dx-container dx-detail-grid">
-            <div className="dx-detail-copy">
+            <div className="service-layout-title">
               <div className="dx-breadcrumb"><a href="/">Home</a><span>/</span><a href="/services">Services</a><span>/</span><span>{service.title}</span></div>
               <p className="dx-eyebrow">Philippines-based engineering support</p>
-              <h1>{service.title}</h1>
+              <h1>{service.title}</h1></div><div className="dx-detail-copy">
               <p className="dx-hero-lead">{service.desc}</p>
               <div className="dx-actions">
                 <a className="dx-btn" href="/contact-us">Scope this lane <span aria-hidden="true">↗</span></a>
@@ -114,7 +114,7 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
             <a href="#lane">Inside the lane</a>
             <a href="#rhythm">Workflow</a>
             <a href="#controls">Controls</a>
-            <a href="#tech-handoff">Handoff</a><a href="#questions">Questions</a>
+            <a href="#tech-handoff">Handoff</a><a href="#working-example">Worked example</a><a href="#questions">Questions</a>
             <a href="#related">Related</a>
             <a className="dx-service-nav-cta" href="/contact-us">Scope this lane ↗</a>
           </div>
