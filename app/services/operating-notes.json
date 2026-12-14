@@ -6,7 +6,14 @@
       "Give the data owner a run record with affected dates, rejected rows, validation results, and the change to downstream tables. Review whether a downstream report also needs refreshing. The owner approves the production replay and verifies the expected recovery point."
     ],
     "question": "What should be tested before rerunning the same input?",
-    "answer": "Check that the replay handles repeated records under the agreed rules and can report any rows it cannot reconcile."
+    "answer": "Check that the replay handles repeated records under the agreed rules and can report any rows it cannot reconcile.",
+    "followThrough": {
+      "heading": "Separate rejected input from rows still awaiting processing",
+      "paragraphs": [
+        "A source delivers a file whose expected field is missing in some rows. Capture the source version, record count and reason the rows were parked.",
+        "Return the run summary with rejected and loaded counts tied to the source. The data owner confirms the correction and whether a replay is needed."
+      ]
+    }
   },
   "devops-release-support": {
     "heading": "Make rollback criteria visible before a release",
@@ -15,7 +22,14 @@
       "Give the release owner the artifact reference, monitoring links, and available recovery steps. If data migrations limit recovery, show the constraint and the approved recovery point before deployment. The release record should say who signed off and what operators observed afterward."
     ],
     "question": "What happens when a post-release check is inconclusive?",
-    "answer": "Follow the agreed pause criteria, preserve the relevant observations, and ask the release owner to confirm whether to continue or recover."
+    "answer": "Follow the agreed pause criteria, preserve the relevant observations, and ask the release owner to confirm whether to continue or recover.",
+    "followThrough": {
+      "heading": "Give the release owner a clear health-check sequence",
+      "paragraphs": [
+        "A deployment updates a service and a scheduled task together. Confirm when each should become observable and which approved checks verify the expected behavior.",
+        "Return the artifact, release timeline and results against the agreed checks. The release owner determines when to continue or use the recovery path."
+      ]
+    }
   },
   "legacy-application-maintenance": {
     "heading": "Change one legacy workflow with a reliable baseline",
@@ -24,7 +38,14 @@
       "The handoff includes the code change, repeatable checks for the affected paths, and any remaining dependency risk. Confirm the result with a user who knows the legacy workflow and record the tested version so the maintenance team can reproduce it."
     ],
     "question": "What if a dependency can’t be upgraded with the fix?",
-    "answer": "Record the dependency and its effect on the proposed scope. Give the owner an estimate for the separate work needed to address it."
+    "answer": "Record the dependency and its effect on the proposed scope. Give the owner an estimate for the separate work needed to address it.",
+    "followThrough": {
+      "heading": "Verify the old result before testing a proposed change",
+      "paragraphs": [
+        "A service’s output is consumed by an internal export and a public page. Capture the existing behavior and confirm which paths are meant to change before implementing the update.",
+        "Return acceptance results for both consumers and record any unresolved dependency. Let the system owner approve the release and recovery plan."
+      ]
+    }
   },
   "mobile-app-development": {
     "heading": "Check a saved draft when connectivity returns",
@@ -33,7 +54,14 @@
       "Share the build, device coverage, and observed states with the product owner. Include checks for repeated submission and a clear indication that a draft is still pending. The product and release owners approve the behavior and the release route."
     ],
     "question": "What happens if the app updates before a draft syncs?",
-    "answer": "Test whether the supported upgrade preserves the draft and applies the agreed recovery behavior. Document any case that needs a product decision."
+    "answer": "Test whether the supported upgrade preserves the draft and applies the agreed recovery behavior. Document any case that needs a product decision.",
+    "followThrough": {
+      "heading": "Keep an interrupted user task recoverable",
+      "paragraphs": [
+        "A user moves between an app and another screen while completing a form. Agree on what should persist and what the app displays when the user returns.",
+        "Return a test build with device coverage and observed states. Confirm the handling of a repeated submission and the maximum supported task interruption with the product owner."
+      ]
+    }
   },
   "next-js-application-development": {
     "heading": "Verify that published content is current where readers land",
@@ -42,7 +70,14 @@
       "Provide the route list, build or release reference, content refresh conditions, and observations from public URLs. Verify canonical, error, and redirect behavior for the affected pages. The owner confirms which paths require fast updates and which can follow the normal refresh interval."
     ],
     "question": "How do you verify a public route after a release?",
-    "answer": "Open the intended URL, check the expected content and metadata, and record the response and release reference for the owner."
+    "answer": "Open the intended URL, check the expected content and metadata, and record the response and release reference for the owner.",
+    "followThrough": {
+      "heading": "Verify a public route after a content change",
+      "paragraphs": [
+        "A content editor publishes a revised page while existing visitors may still see an older version. Check the agreed cache refresh approach and verify what an unauthenticated visitor receives.",
+        "Return the public path, release record and checked page title and canonical. Include the preview reference and owner for any residual propagation delay."
+      ]
+    }
   },
   "node-js-api-development": {
     "heading": "Define what a client receives after a request is retried",
@@ -51,7 +86,14 @@
       "Deliver the contract example, test results, and diagnostic references that support can use when reviewing a report. Keep confidential request data out of routine logs through the approved logging controls. The owner approves how clients are told to retry and how errors are communicated."
     ],
     "question": "What should an integration owner see in the handoff?",
-    "answer": "Provide representative success and failure responses, contract or version changes, and instructions for confirming a request’s outcome safely."
+    "answer": "Provide representative success and failure responses, contract or version changes, and instructions for confirming a request’s outcome safely.",
+    "followThrough": {
+      "heading": "Give an integration owner a way to reconcile retries",
+      "paragraphs": [
+        "An approved client can repeat a request after a timeout. Confirm the expected response, matching request reference and how repeated attempts should appear in routine logs.",
+        "Deliver a contract example and observations from a representative replay. The integration owner approves retry expectations and reconciliation fields."
+      ]
+    }
   },
   "qa-automation-engineering": {
     "heading": "Investigate a flaky test in a shared queue",
@@ -60,7 +102,14 @@
       "Show the failure record, the change, and the results of repeated runs at the concurrency that exposed the issue. The QA owner confirms the coverage and passes any remaining environmental dependency to the appropriate team."
     ],
     "question": "When does an intermittent failure need a product owner?",
-    "answer": "Raise it when evidence suggests the observed behavior can affect users, and provide the reproduction conditions and affected workflow with the test record."
+    "answer": "Raise it when evidence suggests the observed behavior can affect users, and provide the reproduction conditions and affected workflow with the test record.",
+    "followThrough": {
+      "heading": "Make a failing test report explain the affected behavior",
+      "paragraphs": [
+        "An automated run fails after test data moves to a new workflow state. Check whether the failure reflects product behavior or setup before recalibrating the fixture.",
+        "Give the reviewer the applied fixture, reproduction conditions and corrected coverage. Record which paths were retested at the intended concurrency."
+      ]
+    }
   },
   "react-frontend-development": {
     "heading": "Preserve the active selection when live data updates",
@@ -69,7 +118,14 @@
       "Give the reviewer a preview and a short coverage list for loading, success, empty, error, and refreshed states impacted by the change. Include any updated interaction notes for components reused elsewhere. The product owner confirms the intended transition."
     ],
     "question": "What is a useful acceptance check for the refresh?",
-    "answer": "Confirm that a reader can identify the current selection and keep working after a reorder or refresh, with a clear recovery state if the record disappears."
+    "answer": "Confirm that a reader can identify the current selection and keep working after a reorder or refresh, with a clear recovery state if the record disappears.",
+    "followThrough": {
+      "heading": "Verify focus after a list refresh",
+      "paragraphs": [
+        "A reader uses the keyboard to open a record and then receives updated list data. Agree how the app should preserve or recover focus when the selected item changes.",
+        "Return a preview and results at desktop and mobile widths. Check empty, loading and refresh states that are affected by the change."
+      ]
+    }
   },
   "shopify-theme-development": {
     "heading": "Review product options through to the cart",
@@ -78,7 +134,14 @@
       "Provide preview links, tested products, and any affected merchant-editable settings. Ask the storefront owner to confirm the language for unavailable combinations before publishing. Check the public theme afterward with the same representative set and record the result."
     ],
     "question": "What belongs in the merchant handoff?",
-    "answer": "Include what changed in the theme, where merchants can edit related content, and which products represent the most important cases to verify."
+    "answer": "Include what changed in the theme, where merchants can edit related content, and which products represent the most important cases to verify.",
+    "followThrough": {
+      "heading": "Verify theme settings in the merchant’s normal editor",
+      "paragraphs": [
+        "A storefront interaction depends on a theme setting the merchant updates each season. Test the preview with representative setting values and confirm the buyer flow when a setting is blank.",
+        "Give the merchant the preview, affected products and approved editing instructions. After publication, sample the actual storefront behavior."
+      ]
+    }
   },
   "wordpress-engineering": {
     "heading": "Preserve editor workflows when a template changes",
@@ -87,6 +150,13 @@
       "Deliver the affected template list, editor checks, and a sample of verified page URLs. Record any required field migration separately, with a recovery plan approved by the owner. Verify publishing and public navigation on a sample after the release."
     ],
     "question": "What if a plugin changes the same markup?",
-    "answer": "Trace the integration on staging and share the affected templates and plugin behavior with the owner before finalizing the release scope."
+    "answer": "Trace the integration on staging and share the affected templates and plugin behavior with the owner before finalizing the release scope.",
+    "followThrough": {
+      "heading": "Verify an editorial workflow after a template change",
+      "paragraphs": [
+        "A template change affects archive entries and the articles an editor previews from the dashboard. Check representative older and newer entries under the authorized workflow.",
+        "Return the template list, test paths and any known plugin dependency. Verify the public URLs once the owner approves the release."
+      ]
+    }
   }
 }

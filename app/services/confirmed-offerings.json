@@ -35,6 +35,13 @@
             "One developer needs access to a billing integration that the in-house owner maintains. Keep the access request scoped to the agreed work and retain the in-house approval.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
           ]
+        },
+        {
+          "heading": "Make handoff responsibility explicit when the team grows",
+          "paragraphs": [
+            "When a second engineer joins a product area, document which work they own, who reviews changes and where open decisions are recorded.",
+            "Give the client lead the updated scope and review rhythm. Keep technical direction, approval and production release decisions with their designated owners."
+          ]
         }
       ],
       "questions": [
@@ -79,6 +86,13 @@
           "paragraphs": [
             "An engineer’s approved start date moves after access and orientation requests have been opened. The coordinator updates the checklist and asks the account owner to confirm the revised date. Access and equipment owners receive the updated timing through the approved workflow. The technical lead receives a readiness summary, with any protected personal details held in the designated record.",
             "The delivery team gets a maintained onboarding checklist, a contact and escalation map, and a list of unresolved administrative items with owners. Agree which summaries are useful on a regular cadence and how confidential issues should reach qualified owners."
+          ]
+        },
+        {
+          "heading": "Give teams a clear administrative onboarding handoff",
+          "paragraphs": [
+            "When an employee start depends on inputs from several teams, track authorized records, requests and dates in one approved workspace.",
+            "Return a status checklist and name the owner for access or employment decisions. Escalate any eligibility or employment-related question to the authorized owner."
           ]
         }
       ],
@@ -130,6 +144,13 @@
             "Several candidates match the languages but differ in production support experience. Capture comparable evidence against the role brief for the hiring team.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
           ]
+        },
+        {
+          "heading": "Define a first assignment with a clear review boundary",
+          "paragraphs": [
+            "Start with a small task that can be finished within the team’s ordinary review cycle. Set the expected inputs, repository access, acceptance evidence and reviewing engineer.",
+            "Return the task output and questions that affected it. Use the resulting handoff to decide where the developer can take additional ownership."
+          ]
         }
       ],
       "questions": [
@@ -177,6 +198,13 @@
             "A form initially assumes every request has a known account, but a new user may start without one. Validate that case with the owner before finalizing the workflow.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
           ]
+        },
+        {
+          "heading": "Agree on what an unfinished request looks like",
+          "paragraphs": [
+            "A workflow saves intermediate work while a reviewer approves a later stage. Define the valid states, owners and data the user needs to resume from each one.",
+            "Give the product owner testable transitions and a list of decisions still open. Demonstrate representative completion and return-for-review paths before acceptance."
+          ]
         }
       ],
       "questions": [
@@ -223,6 +251,13 @@
             "A form accepts a value the API rejects when it reaches a stricter schema rule. Align validation and capture the expected error behavior in tests.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
           ]
+        },
+        {
+          "heading": "Check the same record through the UI and API",
+          "paragraphs": [
+            "A record is edited in the browser while a secondary view still shows the old value. Trace the approved behavior through the application and verify the correct response and refresh state.",
+            "Give the reviewer the changed screens, API expectations and test data state. The product owner confirms the user-facing behavior if a save is pending or fails."
+          ]
         }
       ],
       "questions": [
@@ -268,6 +303,13 @@
           "paragraphs": [
             "The business wants editors to maintain staff profiles and reuse them on department pages. The developer maps the profile fields and builds a staging view within the existing publishing system. Editors test adding a new profile, removing a listing from a department, and handling a missing photo. The owner then reviews the field definitions, listing layout, and the migration or rollback approach before rollout.",
             "A useful handoff includes a staging demo, versioned source, editor instructions, test results, and a list of approvals or release dependencies. Record who will maintain the extension and where issues should be reported after launch."
+          ]
+        },
+        {
+          "heading": "Keep older content usable after an editor change",
+          "paragraphs": [
+            "A new content field has no value in older records. Review representative content and agree how each editor and public template should handle the missing value.",
+            "Deliver the content examples, preview links and editor steps. Confirm publication and consumption on a sample under the CMS owner’s review."
           ]
         }
       ],
@@ -319,6 +361,13 @@
             "A support role can see a case summary but should receive no restricted fields. Verify the intended output with the owner and add defensive tests for both roles.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
           ]
+        },
+        {
+          "heading": "Review policies against approved roles and resources",
+          "paragraphs": [
+            "Start with an inventory of legitimate caller roles and the resources each role is authorized to access. Record policy inconsistencies for the owner without changing production permissions.",
+            "Return a documented permission matrix and the approved verification results. The security owner confirms changes and reviews the resulting access boundaries."
+          ]
         }
       ],
       "questions": [
@@ -365,6 +414,13 @@
             "A scheduled job is still sending data to the old environment during validation. Keep the job disabled in the new copy until the owning team chooses the handover point.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
           ]
+        },
+        {
+          "heading": "Define the comparison points before moving an application",
+          "paragraphs": [
+            "An application depends on a database and a background job that follow different release schedules. Identify the required interfaces and accepted checks for a rehearsal.",
+            "Give the migration owner a cutover sequence, known dependencies and recovery criteria. Confirm the current environment and owner before the approved transition."
+          ]
         }
       ],
       "questions": [
@@ -410,6 +466,13 @@
           "paragraphs": [
             "A file contains recognizable data but misses a required column. Return a clear validation error and keep accepted records separate according to agreed rules.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        },
+        {
+          "heading": "Give a scheduled job a documented partial-failure state",
+          "paragraphs": [
+            "A Python processing task may complete some inputs before an external dependency becomes unavailable. Confirm what should be retained, retried or put into review.",
+            "Deliver the run summary, test cases and expected recovery behavior. The project owner approves intended scheduling and the source used to verify completeness."
           ]
         }
       ],
@@ -458,6 +521,13 @@
             "A test becomes quicker after a warm-cache run while first visits remain slow. Record both measurements and target the slow path that affects users.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
           ]
+        },
+        {
+          "heading": "Check the user path behind a slower benchmark",
+          "paragraphs": [
+            "A key application page loads slowly after a change to an adjacent view. Compare performance under equivalent conditions and inspect the approved trace for the affected user path.",
+            "Return baseline and retest results with the application version and sample conditions. Agree on what needs further investigation before claiming an improvement."
+          ]
         }
       ],
       "questions": [
@@ -504,6 +574,13 @@
             "A service appears unowned in the billing export but supports a quarterly batch job. Validate its role and review the proposal before changing capacity.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
           ]
+        },
+        {
+          "heading": "Explain a cost movement with comparable usage periods",
+          "paragraphs": [
+            "A report rises after a scheduled job starts serving a larger workload. Compare like periods, service tags and the source of the usage change before suggesting a review.",
+            "Give the infrastructure owner the dated cost view and candidate drivers. Document any assumptions about scaling or configuration before an authorized change is considered."
+          ]
         }
       ],
       "questions": [
@@ -549,6 +626,13 @@
           "paragraphs": [
             "An order combines ready-stock items with a delayed item. Define the approved checkout and fulfillment behavior before changing how availability is shown.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        },
+        {
+          "heading": "Check an order flow when one fulfillment item is unavailable",
+          "paragraphs": [
+            "A buyer adds two products that ship from different locations. Agree on the expected delivery information, item state and checkout behavior for the test.",
+            "Give the product owner a preview covering order creation, customer confirmation and warehouse handoff. Record assumptions about tax, shipping or availability for owner review."
           ]
         }
       ],
@@ -597,6 +681,13 @@
             "A service appears healthy until the first request requires a backend dependency. Add the agreed readiness behavior and test a rolling update in the approved environment.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
           ]
+        },
+        {
+          "heading": "Verify workload readiness separately from container startup",
+          "paragraphs": [
+            "A rollout starts containers before requests can be served. Agree with the service owner on observable readiness and the conditions for pausing promotion.",
+            "Capture the build artifact, workload checks and rollout decision in the release record. Verify the approved public or internal service behavior after deployment."
+          ]
         }
       ],
       "questions": [
@@ -643,6 +734,13 @@
           "paragraphs": [
             "A plugin update coincides with a failing form. Isolate the change in a preview and confirm the normal form path before recommending a release.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        },
+        {
+          "heading": "Document the recovery before closing the incident",
+          "paragraphs": [
+            "A site returns an error after an approved update. Record the affected public routes, relevant change version and recovery steps the service owner authorizes.",
+            "Verify a sample of normal public and editorial paths after restoration. Return a concise incident note showing which owner will handle follow-up."
           ]
         }
       ],
@@ -700,6 +798,13 @@
             "A reusable layout block is shared by another page. Confirm scope before applying a change to the shared version.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
           ]
+        },
+        {
+          "heading": "Keep an older page readable after changing the layout",
+          "paragraphs": [
+            "A modernized section is reused on older posts with shorter titles and missing fields. Verify both contexts and check narrow viewports for wrapping or clipping.",
+            "Give the editor the affected URLs and instructions for the fields they control. Confirm the approved preview and sample published pages."
+          ]
         }
       ],
       "questions": [
@@ -755,6 +860,13 @@
           "paragraphs": [
             "A bug affects returning users on one app version but fresh installs work. Reproduce both upgrade and fresh paths before deciding on the correction.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        },
+        {
+          "heading": "Check an update with existing user data",
+          "paragraphs": [
+            "A mobile update changes a screen used by people with older local records. Test a representative upgrade path using approved sample data and verify what persists after reopening.",
+            "Give the release owner the device matrix, version and observed results. Flag cases where the product owner must confirm an acceptable recovery path."
           ]
         }
       ],
@@ -812,6 +924,13 @@
             "A developer proposes an interface change that affects more screens than the assigned feature. The lead documents the dependencies and asks the owner to confirm scope.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
           ]
+        },
+        {
+          "heading": "Use the lead review to resolve an unclear interaction",
+          "paragraphs": [
+            "A developer proposes a component change that affects several screens. Ask the technical lead to confirm the existing interface behavior and which use cases need attention.",
+            "Give the product owner review notes and a React preview for the agreed states. Record any unfinished behavior and the responsible contributor."
+          ]
         }
       ],
       "questions": [
@@ -867,6 +986,13 @@
           "paragraphs": [
             "A response lacks evidence needed for a user decision. Show the expected fallback state and keep the approval step with the user.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        },
+        {
+          "heading": "Make the search fallback part of the acceptance test",
+          "paragraphs": [
+            "Agree on how an approved query should behave when a source has no useful result or the feature is unavailable. Include a sample of permitted inputs and known UI states.",
+            "Return the test results, fallback behavior and content-owner questions in the release review. Keep model, data and access choices with their responsible owners."
           ]
         }
       ],
@@ -924,6 +1050,13 @@
             "An old system emits a record with an empty field the downstream system requires. Quarantine the individual event for review instead of silently assigning a default.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
           ]
+        },
+        {
+          "heading": "Reconcile changes where two systems disagree",
+          "paragraphs": [
+            "A source marks a record closed while the connected system still reports it active. Compare source IDs and event dates and document which system is authoritative for each field.",
+            "Give the integration owner the discrepancy record and an approved test of corrected synchronization. Keep audit references intact during updates."
+          ]
         }
       ],
       "questions": [
@@ -979,6 +1112,13 @@
           "paragraphs": [
             "Two contacts share the same name but have different account and consent history. Retain external IDs and ask the data owner to resolve the possible duplicate.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        },
+        {
+          "heading": "Review duplicates before allocating migrated ownership",
+          "paragraphs": [
+            "A migration file contains two identifiers for the same company and does not confirm which owns open deals. Preserve both source references and flag the record for review.",
+            "Return counts of loaded, held and rejected records with the owner for each open decision. Confirm controlled imports against approved totals."
           ]
         }
       ],
@@ -1036,6 +1176,13 @@
             "A test result changes when the device wakes from low power instead of starting fresh. Capture the two sequences and share reproducible observations with engineering.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
           ]
+        },
+        {
+          "heading": "Capture the conditions behind a failed device test",
+          "paragraphs": [
+            "A device fails a test only under one approved power or environment configuration. Record the firmware version, fixture setup and observation without changing test controls.",
+            "Return the reproducible test record and owner for next review. Compare the verified behavior against the written acceptance criteria."
+          ]
         }
       ],
       "questions": [
@@ -1091,6 +1238,13 @@
           "paragraphs": [
             "An old example sends a field that is now optional. Update the example and explain default behavior after confirming it with the API owner.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        },
+        {
+          "heading": "Tie an example response to the published API version",
+          "paragraphs": [
+            "When an endpoint adds a response field, compare the existing samples with the accepted contract and identify which consuming teams need an update.",
+            "Deliver a dated example with the endpoint version, expected response and representative error format. Have the API owner confirm release and maintenance responsibility."
           ]
         }
       ],
@@ -1148,6 +1302,13 @@
             "A target schema rejects historical rows without an expected relationship. Preserve rejected IDs and let the data owner decide how to resolve the records.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
           ]
+        },
+        {
+          "heading": "Check the cutover against an agreed data baseline",
+          "paragraphs": [
+            "Before a migration rehearsal, capture the source schema version, table counts and representative business totals. Identify anything the destination deliberately converts or excludes.",
+            "Provide the cutover checklist, validation outputs and rollback criteria agreed by the owner. Keep unresolved source differences visible before promotion."
+          ]
         }
       ],
       "questions": [
@@ -1204,6 +1365,13 @@
             "A new required field breaks an existing import path. Test both manual entry and the approved integration before publishing the change.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
           ]
+        },
+        {
+          "heading": "Test a workflow change across representative records",
+          "paragraphs": [
+            "A revised routing rule should affect records in one approved segment. Use example inputs that meet and fall outside the rule and compare their resultant assignment.",
+            "Return the test results and affected fields to the CRM owner. Make any existing manual follow-up visible before moving the new workflow into use."
+          ]
         }
       ],
       "questions": [
@@ -1259,6 +1427,13 @@
           "paragraphs": [
             "An inventory adjustment posts correctly but does not reconcile with the expected report. Record the difference and route it to the finance and implementation owners.",
             "Recreate the representative failure in the approved environment and record the relevant version, source data and observed state. When an unexpected record or dependency changes the outcome, surface it for review and keep the user or operator aware of what is pending. Retain evidence before deciding that the change is ready."
+          ]
+        },
+        {
+          "heading": "Reconcile one approved process from entry to report",
+          "paragraphs": [
+            "An order or invoice follows a new ERP workflow with a later approval step. Walk an agreed sample through entry, routing and reporting and compare the recorded outputs.",
+            "Confirm what happens when supporting information is missing and give the process owner the observed results. System and process owners approve production changes."
           ]
         }
       ],
