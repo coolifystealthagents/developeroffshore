@@ -1,6 +1,7 @@
 import { OperatingNotes } from "../OperatingNotes";
 import { confirmedOfferings, ConfirmedOffering } from '../confirmed-offerings';
 import { serviceEditorial } from '../editorial';
+import deliveryDetails from '../delivery-details.json';
 import '../directory.css';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
@@ -54,10 +55,11 @@ const rhythm = [
 export default async function Service({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const offering = confirmedOfferings[slug];
-  if (offering) return <><Header/><main id="main-content" tabIndex={-1}><ConfirmedOffering offering={offering} /></main><Footer/></>;
+  if (offering) return <><Header/><main id="main-content" tabIndex={-1}><ConfirmedOffering offering={offering} details={deliveryDetails[slug as keyof typeof deliveryDetails]} /></main><Footer/></>;
   const service = fleetServices.find((item) => item.slug === slug);
   if (!service) notFound();
   const editorial = serviceEditorial[service.slug];
+  const details = deliveryDetails[service.slug as keyof typeof deliveryDetails];
   const url = `${base}/services/${service.slug}`;
   const related = fleetServices.filter((item) => item.slug !== service.slug).slice(0, 3);
   const graph = {
@@ -222,7 +224,11 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
         </section>
 
         <section className="dx-container dev-handoff" id="tech-handoff">
-          <h2>{editorial.title}</h2><p>{editorial.handoff}</p><a className="dx-btn" href="/contact-us">Review your delivery lane</a>
+          <h2>{editorial.title}</h2>
+          <p>{editorial.handoff}</p>
+          <p data-delivery-scenario="">{details.scenario}</p>
+          <p data-delivery-handoff="">{details.handoff}</p>
+          <a className="dx-btn" href="/contact-us">Review your delivery lane</a>
         </section>
         <OperatingNotes slug={slug} className="dx-container dev-handoff" />
         <section className="dx-container sp-faq dev-faq" id="questions">
@@ -240,6 +246,10 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
                   <p>{faq.answer}</p>
                 </details>
               ))}
+              <details data-delivery-faq="">
+                <summary>{details.question}</summary>
+                <p>{details.answer}</p>
+              </details>
             </div>
           </div>
         </section>

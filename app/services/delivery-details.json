@@ -1,0 +1,212 @@
+{
+  "next-js-application-development": {
+    "scenario": "If the first ticket is a new account page, agree on which records it needs, how each loading state appears, and which existing route offers the closest pattern. Build one preview with representative signed-in and empty states. A route working against fixture data gives the reviewer a concrete starting point for checking the integration assumptions.",
+    "handoff": "The review package can include the changed route, a preview link, and the results of checks for empty, loading, and error states. Call out any assumptions about caching or redirects so the application owner can review them alongside the implementation.",
+    "question": "What should a reviewer check when a route depends on upstream data?",
+    "answer": "Use a representative success case and a controlled example where the upstream service cannot return the requested record. Agree on the visible outcome for each case before release."
+  },
+  "react-frontend-development": {
+    "scenario": "For a form improvement, start with the design-system inputs, validation copy, and expected keyboard behavior. Walk through a draft saved successfully, a field error, and a server response that requires retry. Reuse the application’s existing view and state patterns so the change can be reviewed as a small addition.",
+    "handoff": "Return the component change together with a state inventory and browser evidence. The design owner can check copy and visual behavior, while the application owner reviews which state lives in the component and which comes from the existing data layer.",
+    "question": "Can we start by updating a single shared component?",
+    "answer": "Yes. Identify its existing callers and use a few representative screens to review the change. Document any prop or styling change that callers need to account for."
+  },
+  "node-js-api-development": {
+    "scenario": "Choose a bounded endpoint, such as saving an order note, and define the permitted fields, what the caller receives, and how repeated requests are handled. Use fictional examples for reviewer agreement. Keep external side effects and responsibility for any existing queues visible in the change brief.",
+    "handoff": "The handoff can include a contract summary, examples for normal and invalid input, test results, and notes about any consumer impact. Include expected log fields so a maintainer can understand the result without recording sensitive request content.",
+    "question": "What if the endpoint has an existing consumer that cannot upgrade immediately?",
+    "answer": "Document the current request and response, then agree on a compatibility period or a separate contract with the owner. Include the existing consumer in the acceptance checks."
+  },
+  "shopify-theme-development": {
+    "scenario": "For a storefront improvement, pick one theme preview and an agreed set of products. Review the template with a normal product, a product missing an optional field, and one with several variants. Document any content setting that the merchandising team is expected to manage after the work is approved.",
+    "handoff": "Hand over the preview, changed template and settings, mobile and desktop checks, and a short editor note. Identify the exact theme version the store owner should review and the steps they use to confirm which revision goes live.",
+    "question": "Who checks that a storefront change is ready for the live theme?",
+    "answer": "The store owner’s reviewer checks the approved preview, product variants, and any cart or merchandising behavior in scope. They retain the decision to promote the theme."
+  },
+  "wordpress-engineering": {
+    "scenario": "For a block or template change, use a staging page that reflects actual editor content, including a long heading, missing image, and any existing reusable block. Document the expected display and editor behavior before updating the template. This gives the reviewer clear examples to compare across site areas that share it.",
+    "handoff": "The handoff can include the test pages, affected template or plugin references, and editor instructions for the approved change. Identify any settings or revisions that should be recorded before the site owner approves release.",
+    "question": "How do we review a shared template change across several page types?",
+    "answer": "Select representative pages that use the shared template, including one with sparse fields and one with typical content. Keep a record of any page-specific behavior the owner expects to preserve."
+  },
+  "qa-automation-engineering": {
+    "scenario": "Start with a customer journey that already has clear acceptance criteria, such as creating and finding a draft. Set up controlled test records and capture which state the suite expects before and after each step. Include one purposeful failure case so a reviewer can distinguish an application issue from a setup problem.",
+    "handoff": "Return a prioritized set of tests, reproducible run instructions, and a record of assumptions about accounts and test data. Document which paths remain manual and who will review a genuine failure after the suite enters the build process.",
+    "question": "Can we add coverage to a workflow that changes frequently?",
+    "answer": "Begin with the parts that have stable user outcomes. Keep fixtures and selectors aligned with the application’s conventions, and flag provisional assertions for review when the workflow changes."
+  },
+  "devops-release-support": {
+    "scenario": "For a service with an existing deployment pipeline, choose one repeatable release and note which inputs, approvals, and health signals its owner already uses. Run the candidate workflow in an approved environment first. Keep the exact application version and configuration change visible so the reviewer can match evidence to the release.",
+    "handoff": "The owner receives the pipeline changes, a checklist for health and rollback readiness, and a compact release record with the environment and commit. Capture who acknowledges alerts and who decides whether to proceed at each approval point.",
+    "question": "Can we improve the release process while keeping the current hosting platform?",
+    "answer": "Yes. Start with a narrow change to the established pipeline, such as making the release version and health result visible. Review it with the owner before extending the workflow."
+  },
+  "data-pipeline-development": {
+    "scenario": "For a daily import, identify the input file family, the expected columns, and the destination record key. Try a valid batch alongside one with an unexpected schema or duplicate identifier. Present rejected or quarantined rows in a way the data owner can review without inspecting the whole source file.",
+    "handoff": "The handoff can contain a source-to-destination map, representative run reports, and replay notes for an approved backfill. Include how missing records or rejected rows appear and who can authorize reprocessing.",
+    "question": "How should we handle late source files?",
+    "answer": "Agree on the cutoff and record when an expected file arrives. Use the owner’s instructions for partial processing or waiting, and show any affected totals in the run evidence."
+  },
+  "mobile-app-development": {
+    "scenario": "Choose one complete mobile task, such as submitting a draft after a network pause. Agree on supported device versions, what the user should see while retrying, and which fields the app can retain. Test the same task on representative screens so the release reviewer can compare behavior consistently.",
+    "handoff": "The reviewer receives the change, observed device and platform results, and notes for release packaging if applicable. List any deeper offline capability or unsupported device case outside the initial acceptance scope so the product team can prioritize it.",
+    "question": "How do we agree which devices to test first?",
+    "answer": "Start with the product team’s supported devices and the features the ticket uses. Choose a combination that exercises screen sizes and operating-system differences relevant to the change."
+  },
+  "legacy-application-maintenance": {
+    "scenario": "If the ticket concerns an old export, first capture examples that downstream users already rely on. Write a narrow check for that behavior and change only the piece needed for the approved task. Record assumptions about undocumented columns or integrations so the maintainer can review them before the change is used broadly.",
+    "handoff": "The review package should identify the affected behavior, checks added or run, and any known follow-up work. Point to the baseline example that supports compatibility claims and record any dependency upgrade as a distinct decision.",
+    "question": "What if the existing application has little automated coverage?",
+    "answer": "Start with a test or documented example that describes the behavior the current ticket touches. Use the owner’s review of that example to constrain the first change."
+  },
+  "dedicated-offshore-development-team": {
+    "scenario": "A team ramp-up can begin with one representative feature, the repositories it touches, and a named internal reviewer. Assign a lead for questions about scope and a separate owner for access or production decisions where appropriate. Review the first small handoff together to make feedback and follow-up expectations concrete.",
+    "handoff": "The onboarding deliverable can show assigned responsibilities, environment access requests, review windows, and a first set of candidate tickets. Capture where work is visible and who can confirm when a contributor is ready to broaden scope.",
+    "question": "Can we begin with a single contributor before expanding the team?",
+    "answer": "Yes. Scope initial work around one defined responsibility and observe whether the current review cadence works. Use the documented handoff and staffing feedback when considering additional roles."
+  },
+  "offshore-hr-and-employment-services": {
+    "scenario": "Before a placement starts, map the role’s reporting line, working arrangement, and who handles routine employment communication. Identify coordination questions that should go to the staffing contact versus questions about day-to-day work that belong with the client’s manager. Put the agreed paths in the onboarding material.",
+    "handoff": "The staffing handoff can include the role brief, point of contact for each type of question, and a schedule for early check-ins. Record who owns any unresolved policy or employment question so it can reach the appropriate reviewer.",
+    "question": "How are changes to working hours handled after onboarding?",
+    "answer": "Document the proposed hours and ask the designated employment and engagement contacts to review them. Record the outcome in the current role instructions and notify the approved contacts."
+  },
+  "hire-offshore-developers-philippines": {
+    "scenario": "When hiring for an existing product, use a representative ticket to explain the stack, required collaboration, and scope of ownership. Screen for the day-to-day work the candidate would perform and plan a first assignment with the internal reviewer. Agree on work-hour overlap before the placement begins.",
+    "handoff": "The hiring handoff can include a role brief, a sample evaluation rubric, and an onboarding plan with access and early feedback. Keep final staffing choices and internal account approvals with their designated owners.",
+    "question": "What if our role spans several technologies?",
+    "answer": "Separate the primary responsibilities from the systems a developer may see occasionally. Use the primary work to set evaluation criteria, then document how supporting specialists or owners handle the other areas."
+  },
+  "custom-web-application-development": {
+    "scenario": "For an internal tool, pick one role and one complete task, such as collecting a request and routing it to the correct reviewer. Agree on which view, fields, and status changes are needed for that task. A reviewable preview lets the product owner refine the workflow before adjacent features are added.",
+    "handoff": "The first handoff can include a walkthrough, the agreed acceptance cases, and a list of open product decisions. Keep small deviations visible so the next sprint can account for them without reopening the whole scope.",
+    "question": "What do we bring if our requirements are still evolving?",
+    "answer": "Bring an example of the current process and name the person who can settle decisions about it. Use the first workflow to clarify expected behavior and defer adjacent requests to a later review."
+  },
+  "mern-stack-development-services": {
+    "scenario": "Choose a slice that needs the interface, application layer, and data store, such as saving a draft and showing it in a list. Map the React state, API contract, and MongoDB document shape before coding. Capture an input error and a successful read so each layer is reviewable by the team.",
+    "handoff": "Return a description of the data flow, the preview or review branch, and evidence for the agreed create and read cases. Document data assumptions and identify where future schema decisions belong.",
+    "question": "Can our existing MERN app keep its current patterns?",
+    "answer": "Yes. Review its existing component, API, and collection conventions before proposing the first change. Flag any departure that needs the engineering owner’s approval."
+  },
+  "cms-and-custom-plug-in-development": {
+    "scenario": "Start with a content type that editors already maintain by hand, such as a resource listing. Agree on which fields are required, how drafts are previewed, and what happens when an optional entry is empty. Build around a representative sample so the editor can inspect the workflow before content is migrated.",
+    "handoff": "The handoff includes the content model, editor flow, and acceptance notes for editing, preview, and publication. Record extension settings and the owner for later changes to validation or publishing rules.",
+    "question": "How do we prepare for a new CMS field used by existing content?",
+    "answer": "Agree on its purpose and default behavior. Test both older content with the field absent and a new record that uses it before rolling out the model."
+  },
+  "api-security-and-access-control": {
+    "scenario": "Begin with a permission matrix for a representative API action and the roles already approved by the application owner. In a controlled environment, verify that each role receives the expected allow or deny result. Capture authorization outcomes and omit sensitive values from the review evidence.",
+    "handoff": "The reviewer receives the proposed access policy changes, a role-to-action matrix, and a summary of defensive verification. Identify any policy decision that still needs approval and keep the change bounded to the assigned action.",
+    "question": "What should be recorded when a role’s expected access is unclear?",
+    "answer": "Log the action and the unanswered policy question, then send it to the application owner for confirmation. Record the approved rule before adding or changing the corresponding checks."
+  },
+  "cloud-migration-services": {
+    "scenario": "Start with one application dependency map that includes the traffic entry point, persistent stores, background workers, and external providers. Test a representative read and write in the approved target environment before discussing cutover. Record which signals the release owner uses to judge readiness and whether a rollback rehearsal is in scope.",
+    "handoff": "The owner can review the environment inventory, staged validation results, and a cutover checklist with responsibilities and decision points. Keep configuration ownership and any outstanding provider change visible next to the affected step.",
+    "question": "Can parts of an application migrate on separate schedules?",
+    "answer": "Yes, where dependencies allow it. Document which components share configuration or state and use the owner’s review to define the sequence and readiness gates."
+  },
+  "python-development-service": {
+    "scenario": "For a Python task such as processing a monthly report, agree on input shape, expected output, and how malformed rows should be surfaced. Use a small set of known examples to test the logic and identify which assumptions belong in configuration. Keep runtime and dependency choices aligned with the repository.",
+    "handoff": "The handoff can include a change summary, repeatable examples, test results, and instructions for rerunning the job in the approved environment. Note who reviews changes to input rules when an upstream format evolves.",
+    "question": "Can an existing Python script be prepared for regular operation?",
+    "answer": "Yes. Begin by clarifying its current inputs, outputs, and run conditions. A narrow first task can make behavior reproducible and document ownership for errors."
+  },
+  "performance-optimization-services": {
+    "scenario": "Select one interaction, such as opening a catalog view, and record the device, data set, and cache conditions for the baseline. After a proposed change, rerun the same interaction under comparable conditions. Flag unrelated environment variation so the reviewer can distinguish a measured change from noise.",
+    "handoff": "Return the measured conditions, before-and-after observations, and the code or configuration differences. Include behavior checks for the revised path and identify which results should be checked again with production data or traffic conditions.",
+    "question": "How do you handle measurements that vary between runs?",
+    "answer": "Repeat the agreed measurements and record the range along with known differences in conditions. Give the reviewer the evidence they need to decide whether the change makes sense for the application."
+  },
+  "offshore-cloud-cost-management-services": {
+    "scenario": "If the team wants to review a recurring cloud charge, begin with the owner’s billing export and resource tags for that period. Match spending lines to services and note shared resources that require an allocation decision. Record operational dependencies before proposing any configuration change.",
+    "handoff": "The owner gets a resource and cost inventory, candidate actions with stated assumptions, and open questions about resources without a clear owner. Show the date range and pricing model with each estimate so it can be reviewed against the next billing period.",
+    "question": "How do you handle an untagged resource with a material cost?",
+    "answer": "Record the resource in the review queue and link the available billing information. Ask the platform owner to identify its purpose and dependencies before any decision about it."
+  },
+  "e-commerce-platform-development": {
+    "scenario": "For a storefront feature, select one purchase flow with representative products, discounts, and fulfillment rules the commerce owner already supports. Define which steps belong to the storefront, commerce platform, and external systems. Review the flow in a test environment using approved sample products and payment settings.",
+    "handoff": "The handoff can include a storefront preview, acceptance records for pricing and checkout states, and notes for catalog and release owners. Identify any existing commerce operation that remains out of scope for the first change.",
+    "question": "Who decides which order scenarios to test before release?",
+    "answer": "The commerce owner confirms the representative scenarios and rules. The delivery team implements and documents the agreed checks for review alongside the proposed change."
+  },
+  "docker-kubernetes-containerization-services-outsourced": {
+    "scenario": "Select one service to package and record its process, configuration inputs, health signals, and storage assumptions. Review how the resulting build runs in the approved target environment before preparing a rollout. Identify who owns configuration at build time and who owns settings provided during deployment.",
+    "handoff": "The reviewer receives the build and deployment change, validation evidence, and rollout notes. Include the release reference and approved recovery path so the platform owner can compare the new version with the existing workload.",
+    "question": "What if the application depends on persistent storage?",
+    "answer": "Document which data must survive a restart and which team owns the store. Use that inventory to plan the container change and the owner’s integrity checks."
+  },
+  "wordpress-error-and-outage-fixing": {
+    "scenario": "For an unavailable WordPress page, begin with the affected URL, start time, recent site changes, and any logs the site owner has approved for review. Preserve the observation timeline and test a proposed correction in staging when the environment permits. Verify the editor and affected visitor path after the approved release.",
+    "handoff": "The site owner receives a concise incident record, the approved change and validation results, and outstanding work it may require. A maintainer can use the record to trace which observations motivated the intervention and what was checked afterward.",
+    "question": "What information helps when an outage appears intermittently?",
+    "answer": "Record an example URL, the time and time zone, what the visitor saw, and any recent changes the owner can confirm. Use those details to compare the incident with authorized logs."
+  },
+  "wordpress-content-and-layout-changes": {
+    "scenario": "For a page revision, choose an approved draft with representative headings, images, links, and long editor text. Test it on narrow and wide screens and record which blocks the content owner will control. Keep the changes within the agreed templates so the owner can review the scope in staging.",
+    "handoff": "The handoff can include the preview, affected page list, mobile and desktop checks, and editor notes for the revised layout. Identify links or reusable blocks that should be checked when the next content batch is published.",
+    "question": "Can a new layout support older pages that use the same blocks?",
+    "answer": "Yes, when the shared blocks and templates are reviewed with representative older content. Call out any page-specific exception the site owner should check."
+  },
+  "mobile-app-maintenance-services": {
+    "scenario": "Pick a maintenance issue that can be reproduced on a supported device, such as a screen that loses its state after navigation. Record the app version, operating system, and relevant device conditions. Compare the candidate build against that example, then check neighboring behavior the fix touches.",
+    "handoff": "The handoff can show the issue, affected versions, validation results, and any release checklist entries the maintainer should revisit. Capture the difference between a ready build and a release still pending store or product-owner review.",
+    "question": "What if a problem only occurs on one operating-system version?",
+    "answer": "Include that version in the reproduction notes and review it with the supported-device list. Use the owner’s decision to prioritize the correction and choose nearby versions for regression checks."
+  },
+  "react-developers-with-a-lead": {
+    "scenario": "For work across several React contributors, pick a feature with a clear component boundary and review its design together before splitting tasks. Have the lead record decisions about component ownership and shared state while the internal owner reviews any new architectural direction.",
+    "handoff": "The review package can include assignments, dependencies, shared interface decisions, and acceptance evidence from each contributor. A regular review window gives the internal owner a clear point to resolve questions that affect other teams.",
+    "question": "How do you keep component reviews consistent across contributors?",
+    "answer": "Agree on the project’s existing design and review rules, then make shared decisions visible where contributors can refer to them. Review representative states together before the work expands."
+  },
+  "ai-features-in-react-apps": {
+    "scenario": "For a search assistant on a documentation site, agree on which approved documents it may use and how the React interface behaves when the evidence is sparse. Include a small evaluation set with straightforward questions, gaps in the documents, and a fallback path the product owner can review.",
+    "handoff": "The handoff can include interface states, evaluation results, and notes on configuration and document ownership. Record known limitations and the approved response when the feature routes a user back to existing search or support.",
+    "question": "What cases belong in a first evaluation set?",
+    "answer": "Choose realistic questions with verifiable answers, examples where the approved content is incomplete, and cases that exercise the expected fallback. The product owner approves the behavior for each."
+  },
+  "offshore-legacy-system-integration": {
+    "scenario": "If a legacy source sends customer updates on a schedule, map identifiers and field values before linking it to a modern application. Use representative rows to check normal updates and records the new system cannot match. Record reconciliation questions alongside their source so the integration owner can review them.",
+    "handoff": "The handoff can include the mapping, sample reconciliation results, and exception-handling notes. Show where to find pending records and who reviews a mapping change when either source system evolves.",
+    "question": "Can the two systems continue operating during integration work?",
+    "answer": "Where the owner’s requirements allow, test with approved copies or a limited feed before enabling a live connection. Document which system owns each field at every stage."
+  },
+  "offshore-crm-data-migration": {
+    "scenario": "Before migrating contacts, compare a representative set with varied identifiers, incomplete fields, and existing company associations. Agree on how duplicates and uncertain mappings reach a reviewer. Test the field map on the sample and inspect preserved relationships before using it for a larger import.",
+    "handoff": "The CRM owner receives the field map, sample import evidence, and a list of records awaiting a merge or mapping decision. Keep source identifiers in the reconciliation record so an owner can trace each exception back to the import.",
+    "question": "How are historical records handled when fields differ between systems?",
+    "answer": "Map the fields that have approved equivalents and flag gaps in the sample. Ask the CRM owner to decide whether an older value belongs in a dedicated field, a note, or the archived source."
+  },
+  "offshore-embedded-systems-testing": {
+    "scenario": "Choose a supported hardware and firmware pairing for the first round. Log the configuration and initial device state, then repeat a representative behavior under controlled conditions. Capture the expected outcome and observation together so the reviewer can assess any intermittent result.",
+    "handoff": "The test handoff can include an equipment and version record, repeatable test procedures, and a defect list with the evidence for each finding. Identify any condition the current test bench cannot represent so the engineering owner can plan further validation.",
+    "question": "How do you record a failure that appears only occasionally?",
+    "answer": "Capture the run conditions, version, and observed behavior with its timing. Repeat the approved case under comparable conditions and flag any uncertainty for the engineering reviewer."
+  },
+  "api-documentation": {
+    "scenario": "Select one common API operation and check its documented request and result against the owner’s current contract. Use example values suitable for publication and include how a caller should interpret a validation response. Note whether the example applies to a specific version or environment.",
+    "handoff": "The documentation handoff can include the updated reference, example requests and responses, and a short review record showing which contract revision was checked. Assign an owner for updates when behavior or version support changes.",
+    "question": "How can the team keep examples current after an API release?",
+    "answer": "Tie the documentation change to the contract review for each release. Where practical, add a way to review examples against representative tests and flag divergences for the documentation owner."
+  },
+  "offshore-database-migration-services": {
+    "scenario": "Choose a representative data set with the relationships and constraints the application relies on. During a staging rehearsal, record the input version and compare counts and selected relationships after migration. Make any unexplained difference visible before the owner reviews cutover and recovery conditions.",
+    "handoff": "The migration handoff can include a rehearsal result, integrity checks, and a cutover runbook with required approvals. Mark the decisions that require the database owner and record the evidence they will see at each step.",
+    "question": "What if the data changes while a migration is being tested?",
+    "answer": "Record the snapshot or input version used for the rehearsal. Review the owner’s plan for capturing subsequent changes and test that plan before treating it as part of the production runbook."
+  },
+  "offshore-crm-customization-services": {
+    "scenario": "For a change to lead routing, choose a sample record for each approved assignment condition and an example that needs a manual review. Agree on what happens when multiple conditions match. Test the behavior in a controlled environment with approved records so the CRM admin can review the results.",
+    "handoff": "The admin receives the workflow definition, test cases, and a record of settings the change relies on. Include where exceptions land and who can adjust routing when the business process changes.",
+    "question": "Can the existing workflow continue while a replacement is tested?",
+    "answer": "Where the platform supports separate test settings, keep the replacement in an approved environment and validate the agreed cases. The admin decides how and when to activate the new workflow."
+  },
+  "offshore-erp-implementation-services": {
+    "scenario": "Begin with one transaction that crosses teams, such as a purchase order moving from entry to review. Identify which roles own the steps and which values the ERP exchanges with other systems. Validate the sequence on an approved sample and flag reconciliation questions to the relevant process owner.",
+    "handoff": "The handoff can include an integration map, test evidence for the approved scenarios, and sign-off points for process owners. Document who maintains reference data and how future configuration changes reach review.",
+    "question": "How do we handle an exception from a neighboring department?",
+    "answer": "Record the affected transaction and which process step needs a decision. Route it to the named owner and include any downstream activity that depends on the outcome."
+  }
+}

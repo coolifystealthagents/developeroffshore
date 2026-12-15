@@ -20,6 +20,13 @@ type Offering = {
   questions?: { question: string; answer: string }[];
 };
 
+type DeliveryDetails = {
+  scenario: string;
+  handoff: string;
+  question: string;
+  answer: string;
+};
+
 export const confirmedOfferings: Record<string, Offering> = data;
 const groups = [
   [
@@ -57,7 +64,7 @@ export function ConfirmedDirectory() {
   </section>;
 }
 
-export function ConfirmedOffering({ offering }: { offering: Offering }) {
+export function ConfirmedOffering({ offering, details }: { offering: Offering; details: DeliveryDetails }) {
   const questions = offering.questions ?? [
     { question: 'What should be included in the first example?', answer: `${offering.deliverable} Use fictional or redacted records when scoping the work.` },
     { question: 'Where do exceptions go?', answer: offering.owner },
@@ -94,7 +101,12 @@ export function ConfirmedOffering({ offering }: { offering: Offering }) {
           ))}
         </section>
         <section id="offering-handoff" className="confirmed-band">
-          <h2>The handoff your team can review</h2><p>{offering.deliverable}</p><h3>Who owns the decision</h3><p>{offering.owner}</p>
+          <h2>The handoff your team can review</h2>
+          <p>{offering.deliverable}</p>
+          <p data-delivery-scenario="">{details.scenario}</p>
+          <p data-delivery-handoff="">{details.handoff}</p>
+          <h3>Who owns the decision</h3>
+          <p>{offering.owner}</p>
         </section>
         <ScopeExample id={offering.editorial?.heading ?? offering.title}/><section id="offering-faq" className="confirmed-band confirmed-faq">
           <h2>Questions before starting</h2>
@@ -104,6 +116,10 @@ export function ConfirmedOffering({ offering }: { offering: Offering }) {
           {offering.editorial?.questions.map(({ question, answer }) => (
             <details key={question}><summary>{question}</summary><p>{answer}</p></details>
           ))}
+          <details data-delivery-faq="">
+            <summary>{details.question}</summary>
+            <p>{details.answer}</p>
+          </details>
         </section>
         <footer className="confirmed-band confirmed-close">
           <h2>Plan the first handoff</h2><p>Bring a representative task, its approved source and the name of the reviewer.</p><Link className="confirmed-action" href="/contact-us">Schedule a consultation</Link>
