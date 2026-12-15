@@ -1,4 +1,19 @@
 /* Scoped to service detail routes. Brand typography and existing controls are inherited. */
+main .dev-photo,
+main .sp-related-thumb {
+  position: relative;
+}
+
+main .sp-related-thumb > img {
+  object-fit: cover;
+}
+
+main .service-legacy-anchor {
+  display: block;
+  height: 0;
+  scroll-margin-top: 7.5rem;
+}
+
 main:has(.service-layout-title) {
   --service-layout-surface: #eaf1f8;
   --service-layout-ink: #284e83;

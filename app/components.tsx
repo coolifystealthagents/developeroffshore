@@ -182,21 +182,28 @@ export function SectionHead({
   );
 }
 
-export function CTA() {
+export function CTA({
+  title = 'Have a backlog but not enough developers?',
+  description = 'Bring one lane, a representative ticket, and the review rules your team already uses. We will turn that into a focused staffing conversation.',
+  contactLabel = 'Request a staffing plan ↗',
+  servicesLabel = 'Compare all ten services',
+}: {
+  title?: string;
+  description?: string;
+  contactLabel?: string;
+  servicesLabel?: string;
+} = {}) {
   return (
     <section className="dx-cta">
       <div className="dx-container dx-cta-inner">
         <div data-reveal>
           <p className="dx-eyebrow">A bounded first sprint</p>
-          <h2>Have a backlog but not enough developers?</h2>
-          <p>
-            Bring one lane, a representative ticket, and the review rules your team already uses.
-            We will turn that into a focused staffing conversation.
-          </p>
+          <h2>{title}</h2>
+          <p>{description}</p>
         </div>
         <div className="dx-cta-actions" data-reveal style={{ '--dx-delay': '100ms' } as CSSProperties}>
-          <a className="dx-btn dx-btn--light" href="/contact-us">Request a staffing plan ↗</a>
-          <a className="dx-link dx-link--light" href="/services">Compare all ten services</a>
+          <a className="dx-btn dx-btn--light" href="/contact-us">{contactLabel}</a>
+          <a className="dx-link dx-link--light" href="/services">{servicesLabel}</a>
         </div>
       </div>
     </section>
