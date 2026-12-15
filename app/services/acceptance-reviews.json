@@ -1,0 +1,247 @@
+{
+  "ai-features-in-react-apps": {
+    "heading": "Check the response against the sources it cites",
+    "check": "Pick one answer the approved documents support and one that requires information outside the indexed collection. In the preview, check the cited source, what the interface shows when supporting material is absent, and how a person returns to ordinary search. Record which document set and interface version were used for the review.",
+    "handoff": "Give the product owner the evaluation examples, the policy for presenting source links, and any unclear results that still need a decision. Keep source coverage and response presentation as separate decisions so a UI approval does not imply the source set is complete.",
+    "question": "What should be agreed before connecting more documents?",
+    "answer": "Name the owner who approves the source set, set expectations for refresh timing, and review what people see when an older source is replaced or removed."
+  },
+  "api-documentation": {
+    "heading": "Have a consumer follow one example from a clean start",
+    "check": "Ask a reviewer who did not write the docs to use the approved test environment and follow the example in order. Record which prerequisites, parameter defaults, status values, and response fields they had to infer. Keep each observation tied to the relevant example and the API version used during the walkthrough.",
+    "handoff": "Return a revised example, the expected response, and a list of points that still need a decision from the API owner. Identify the version or release when each change becomes usable so the published documentation can be compared with the service a consumer actually reaches.",
+    "question": "How should examples distinguish API versions?",
+    "answer": "Label the version and any setup assumptions at the start of the example. Keep an older example reachable when the corresponding version is still supported."
+  },
+  "api-security-and-access-control": {
+    "heading": "Review normal access with approved test roles",
+    "check": "Use test accounts representing two ordinary roles in an authorized development environment. Review the approved permission matrix with the system owner, then confirm the documented access outcome and user-facing message for a representative action. Keep only role labels and expected outcomes in the evidence package.",
+    "handoff": "Give the owner a summary of the intended access rules, the roles reviewed, and the approval needed for any permission change. Leave production access and policy decisions with the application owner. Capture reviewer notes without copying tokens, real account data, or private credentials into the ticket.",
+    "question": "What belongs in the access-review handoff?",
+    "answer": "Include the approved role matrix, affected workflows, and the intended owner for pending decisions. Store sensitive evidence only in the organization’s designated system."
+  },
+  "cloud-migration-services": {
+    "heading": "Verify the application during a rehearsed cutover",
+    "check": "Select one user flow that depends on the web tier and a data or storage service. In the approved rehearsal, compare the outcome before and after directing the test flow to the new environment. Document which dependencies were confirmed, what still points at the old environment, and who would decide to pause.",
+    "handoff": "Return the dependency checklist, representative smoke-check results, and the owner of the final cutover decision. Include which traffic or job schedules the plan covers so an untested background process stays visible as an open risk before a production move.",
+    "question": "Which dependencies belong in the rehearsal?",
+    "answer": "Include the systems needed for the chosen flow and its background work. Assign an owner to external dependencies the team cannot reproduce in the rehearsal."
+  },
+  "cms-and-custom-plug-in-development": {
+    "heading": "Review the editor experience with existing content",
+    "check": "Use a draft, a published item, and a content entry created before the proposed plugin change. Walk through the editor preview using approved examples and check how existing settings are displayed, saved, and reused. Record any configuration the editor must choose during rollout.",
+    "handoff": "Hand over the changed plugin or settings, the affected content types, and the reviewer’s check results. Call out any theme or extension dependency separately so the site owner can choose when to enable the change and which content to review afterward.",
+    "question": "How do we review an editor change against old entries?",
+    "answer": "Use a published sample and a draft made before the change. Check that both still render and that the editor can complete the approved edit without resetting existing fields."
+  },
+  "custom-web-application-development": {
+    "heading": "Review one end-to-end task before expanding the build",
+    "check": "Agree on one user action that starts with existing data and ends in a visible result. Walk through the normal result, an incomplete form, and a task that must wait for another owner. Review the design and behavior together so mismatched expectations surface while the change is still small.",
+    "handoff": "Return the preview, changed routes or components, the agreed test outcomes, and decisions still needed on scope. Keep feedback about the current task separate from ideas for later screens so the product owner can accept one piece without implicitly approving the next.",
+    "question": "What is a useful first slice for a custom application?",
+    "answer": "Pick a real task with a starting record, a finished state the reviewer can recognize, and a fallback when an input is missing."
+  },
+  "data-pipeline-development": {
+    "heading": "Verify the result when a late record arrives",
+    "check": "Choose a sample batch with an ordinary record, a duplicate, and a late record for a period that was already reported. Compare the input count, output count, and rejection or deferral record against the agreed definitions. Record which source window and implementation version produced the run.",
+    "handoff": "Give the reviewer the run reference, reconciliation counts, and an explanation of each difference. Keep the replay or correction decision with the data owner and record who will confirm the downstream report after an approved change.",
+    "question": "What should a late-record check show?",
+    "answer": "Show the original event time and when it arrived, the window it belongs to, and the approved treatment when a published result might change."
+  },
+  "dedicated-offshore-development-team": {
+    "heading": "Review how work travels across the first sprint",
+    "check": "Choose a representative ticket that needs delivery, internal review, and a decision from another team. Walk it through the actual backlog and review tools. Record assignment, the evidence expected at review, and the time and owner for any blocked decision.",
+    "handoff": "Give the engineering lead a short record of what the team completed, where work waited, and whose decision would unblock it. Use that evidence to adjust assignments and review capacity before transferring additional streams of work.",
+    "question": "How can a first sprint expose review bottlenecks?",
+    "answer": "Track the handoff from ready for review through feedback and acceptance. Check whether open decisions already have an owner and a realistic next review time."
+  },
+  "devops-release-support": {
+    "heading": "Rehearse a release with a documented pause point",
+    "check": "Pick a small change and use the team’s approved staging process to check the intended build, environment settings, and smoke paths. Record which health or acceptance check would pause the release. Walk through the decision and handoff with the release owner using test services and approved accounts.",
+    "handoff": "Return the build reference, environment and smoke results, the pause criteria, and the names of the reviewers who can authorize the next step. Make clear which approval covers staging and which decision is still needed before a production rollout.",
+    "question": "Who decides whether a rollout should pause?",
+    "answer": "The designated release owner applies the team’s agreed criteria. Support assembles the current evidence and routes the decision when a required check does not pass."
+  },
+  "docker-kubernetes-containerization-services-outsourced": {
+    "heading": "Check that a new runtime is ready for staging traffic",
+    "check": "Use one approved workload and compare what it needs to start, serve a request, and stop cleanly in staging. Review the image reference, documented settings, resource assumptions, and health checks with the platform owner. Exercise the normal restart path while keeping shared workloads and production out of the rehearsal.",
+    "handoff": "Provide the image reference, deployment changes, staging observations, and setup items the platform team must approve. Record which settings are application-specific so the reviewer knows what can be reused and what needs a separate review for the next workload.",
+    "question": "What should a container handoff include besides the image?",
+    "answer": "Include the expected startup and shutdown behavior, runtime configuration references, and who reviews readiness before traffic moves to the new workload."
+  },
+  "e-commerce-platform-development": {
+    "heading": "Compare a storefront change across product and cart states",
+    "check": "Pick a preview collection with an available item, a sold-out option, and a promotion controlled by the current store rules. Review the journey from the listing through cart with test catalog data. Check whether the change presents product and cart states consistently at common viewport widths.",
+    "handoff": "Give the storefront owner the preview, test products and scenarios, and notes on any decision involving prices, availability, or published content. Keep a preview acceptance distinct from permission to change a live catalog or publish a storefront version.",
+    "question": "What should a storefront preview prove before publication?",
+    "answer": "Show the agreed behavior on representative product, variant, and cart states. Let the storefront owner approve any change to live merchandising or customer-facing terms."
+  },
+  "hire-offshore-developers-philippines": {
+    "heading": "Use the same sample to review role fit",
+    "check": "Give the engineering lead a redacted ticket showing the day-to-day work, expected overlap, and the artifact a reviewer receives. Use the same task and acceptance criteria in each discussion so notes can tie directly to the role. Record which skills and handoffs still need to be confirmed.",
+    "handoff": "Return a brief with the required experience, onboarding dependencies, and the manager who accepts the first assignment. Keep recruitment logistics separate from the engineering decisions about code ownership, access, and release so each team can review its own part.",
+    "question": "What makes an evaluation task representative?",
+    "answer": "Use a small piece of the real backlog with redacted data, a clear finish condition, and the review standard the developer would meet during ordinary work."
+  },
+  "legacy-application-maintenance": {
+    "heading": "Verify behavior through one dependent workflow",
+    "check": "Choose a maintenance change that appears small but has an existing downstream consumer. Record the current output with approved fixtures before changing the code. Check the same normal and incomplete inputs after the change and confirm that unaffected callers still get the expected result.",
+    "handoff": "Give the maintainer the diff, the verified caller paths, and the list of behaviors that were outside the first slice. Keep any compatibility change or upgrade timing with the application owner and record who will review the next affected workflow.",
+    "question": "When is a legacy behavior worth documenting separately?",
+    "answer": "Document it when current callers rely on it and the existing requirements do not explain it. Include the fixture and observed behavior so the maintenance decision can be reviewed."
+  },
+  "mern-stack-development-services": {
+    "heading": "Walk a change through the browser, API, and stored record",
+    "check": "Start with a small feature where one browser action creates or updates a record. Review the user outcome, the API response, and the resulting data with fictional fixtures. Include an incomplete input example and a repeat submission where the expected behavior should be consistent.",
+    "handoff": "Return the preview, affected route and data fields, and the evidence that ties the visible behavior to the stored record. Ask the application owner to review effects on existing callers and to confirm any data change needed before release.",
+    "question": "How do we review a change spanning several layers?",
+    "answer": "Use one example a reviewer can trace from the interface to the API and database. Include which layer owns each state and record the expected result at each boundary."
+  },
+  "mobile-app-development": {
+    "heading": "Review a feature under ordinary interruptions",
+    "check": "Choose a preview flow that saves a draft or completes a short task. Walk it through a normal completion, a temporary connection loss, and a return after the app goes to the background. Use approved test devices and records, and note which user state should be preserved in each case.",
+    "handoff": "Share the preview build, devices or simulators checked, and a map of outcomes when the flow was interrupted. Give the mobile owner any decision about retry messaging, draft persistence, or platform differences before the feature is accepted.",
+    "question": "Which devices belong in the first review?",
+    "answer": "Use the device and operating-system versions agreed for the release. Pick cases that cover the expected display sizes and any platform behavior the feature depends on."
+  },
+  "mobile-app-maintenance-services": {
+    "heading": "Check the fix against the installed version",
+    "check": "Reproduce the reported user symptom using the approved build and relevant device details. Review the fix with the same state and a representative update from the previous build. Record whether existing preferences and unfinished work still behave as expected after installation.",
+    "handoff": "Hand over both build references, reproduction notes, device results, and any unresolved app-store or rollout decisions. Separate the confirmed fix from issues on devices or conditions outside the test so support can describe what was checked accurately.",
+    "question": "What should be in a mobile maintenance report?",
+    "answer": "Include the affected build, devices checked, the expected behavior after the fix, and any open issue the release owner needs to consider."
+  },
+  "next-js-application-development": {
+    "heading": "Check published and preview behavior for the same route",
+    "check": "Choose a route that displays a revised content record. In preview, compare the planned loading, missing-record, and success states. On the approved public test URL, check the published title, canonical, and current record after the expected refresh. Record the route and build reference with each observation.",
+    "handoff": "Give the application owner the preview link, state checks, and a short record of which pages share the rendering or caching decision. If one route needs different freshness from the others, explain which paths differ and ask the owner to confirm the intended behavior for each group.",
+    "question": "Which route states belong in the release checklist?",
+    "answer": "Include the expected result for a published record, a record that cannot be found, and a temporary data problem. Use approved fixtures and verify the public metadata for the route that will be released."
+  },
+  "node-js-api-development": {
+    "heading": "Review an endpoint when a caller submits the same operation twice",
+    "check": "Scope one write operation with an approved API contract and fictional records. Check the successful request, missing-field response, and repeated operation in the approved development environment. Note what each caller sees and confirm the resulting record reflects the agreed behavior.",
+    "handoff": "Return the updated contract, representative request and response examples, and a record of any change for existing consumers. Give the API owner the decision on compatibility and rollout timing before another client starts relying on the new behavior.",
+    "question": "What proof is useful for a write-endpoint change?",
+    "answer": "Include the contract version, the supported responses, and the observed result for ordinary and repeated submissions using approved test data."
+  },
+  "offshore-cloud-cost-management-services": {
+    "heading": "Explain a forecast change using the source usage period",
+    "check": "Compare the agreed billing and usage exports for the same service, account, and date range. Identify whether a change reflects consumption, a different rate, or a categorization update. Keep estimates and the explanation of their assumptions separate from the actual invoice total.",
+    "handoff": "Give the cloud owner a list of services that account for the movement, the source references, and recommendations marked for review. Leave changes to capacity, purchasing, or service configuration with the authorized account owner.",
+    "question": "What makes a cloud-cost summary reproducible?",
+    "answer": "Record the export time, billing period, filters, and currency. Note whether the comparison includes credits, commitments, or allocations so a reviewer can repeat it."
+  },
+  "offshore-crm-customization-services": {
+    "heading": "Review an automation against an existing CRM process",
+    "check": "Use an approved test workspace to walk one record through the current process and the proposed change. Include an incomplete record and a record assigned to a team outside the starting scope. Record which fields and statuses changed and who reviews any automation that affects multiple teams.",
+    "handoff": "Return the workflow draft, example record references, and a list of affected owners or reports. When the business owner approves the work, document which version should be enabled and what signs would prompt a review after rollout.",
+    "question": "How can we check whether existing workflows are affected?",
+    "answer": "Use the approved process map to select a few records that share the changed field or status. Compare the resulting actions and leave ambiguous ownership with the process owner."
+  },
+  "offshore-crm-data-migration": {
+    "heading": "Review a contact and its related records after a trial import",
+    "check": "Select a small fictional or approved sample with a contact, linked organization, activity history, and an unresolved duplicate. Compare source counts, related-record links, and the outcome for each record in the trial. Leave uncertain merges in the review queue with their source identifiers.",
+    "handoff": "Hand off the source-to-target mapping, rejected rows, and a count of records and relationships that were confirmed. Ask the authorized CRM owner to approve mapping changes and the final import after checking the sample.",
+    "question": "How should duplicate records be handled before import?",
+    "answer": "Agree the match criteria with the CRM owner. Document candidates and preserve their source IDs so unresolved merges can be reviewed before the import is approved."
+  },
+  "offshore-database-migration-services": {
+    "heading": "Verify one set of records at the cutoff",
+    "check": "Use a sample table or business object with ordinary records, updates near the cutoff, and a relationship another service reads. Compare counts and representative values at the same point in time before reviewing the new copy. Show which checks demonstrate preserved values and which items still need investigation.",
+    "handoff": "Give the data owner the rehearsal references, query or check outputs kept in the approved workspace, and the criteria for pausing a cutover. Record who confirms downstream reads and what happens to new writes while the transfer is under review.",
+    "question": "What should the cutover reviewer see before approving?",
+    "answer": "Include the time window, source and target references, reconciliation summary, outstanding exceptions, and the owner who can confirm each dependent service."
+  },
+  "offshore-embedded-systems-testing": {
+    "heading": "Repeat a test with the same device and firmware context",
+    "check": "Select a supported behavior and run it with the approved test setup. Record the firmware build, hardware revision, configuration, and expected outcome. Repeat an intermittent result under the same recorded conditions before passing the observation to the engineer who owns the device.",
+    "handoff": "Return the test steps, fixture references, observed result, and any uncertainty about the setup or device state. The receiving engineer should be able to repeat the observation before deciding whether a change belongs in firmware, the test, or the fixture.",
+    "question": "Which device details are important in the handoff?",
+    "answer": "Provide the hardware revision, firmware build, configuration, and fixture used for the test. Record differences between devices when they affect reproduction."
+  },
+  "offshore-erp-implementation-services": {
+    "heading": "Reconcile a representative transaction across modules",
+    "check": "Choose an approved test transaction that moves between the teams covered by the ERP rollout. Check the starting record, expected handoff, status after processing, and any ledger or reporting result the owner needs to review. Keep open decisions about roles and mappings visible beside the test.",
+    "handoff": "Give the implementation owner the scenario, tested configuration version, and team responsible for each unresolved action. Record which business owner accepts the transaction before repeating the pattern in another module or entity.",
+    "question": "What should the first ERP walkthrough cover?",
+    "answer": "Start with a transaction that exercises the proposed workflow across the teams in scope. Include the expected owner, evidence, and result at each handoff."
+  },
+  "offshore-hr-and-employment-services": {
+    "heading": "Make onboarding ownership visible before day one",
+    "check": "Use a fictional start record to check which team owns onboarding documents, schedule alignment, and access requests. Record where each action is confirmed and who takes over if a prerequisite is delayed. Keep personnel documents in authorized systems and use status references in the shared tracker.",
+    "handoff": "Give the hiring and delivery leads a dated onboarding checklist with open tasks and current owners. Keep employer decisions and access approvals with their designated teams so a new developer knows whom to contact for each outstanding item.",
+    "question": "What belongs in a shared onboarding tracker?",
+    "answer": "Include status, due date, and owner for each approved task. Keep sensitive records in their designated system and share only the readiness information required by the delivery team."
+  },
+  "offshore-legacy-system-integration": {
+    "heading": "Verify the handoff when an older system responds late",
+    "check": "Select one approved transaction exchanged between the systems. Review the expected fields and acknowledgment with the system owners, then exercise a delayed response in a controlled environment. Record what each side shows while the transaction is waiting and how its eventual outcome can be traced.",
+    "handoff": "Give the integration owner the source and destination references, the observed status at each handoff, and any open decision on retries or manual review. Retain enough information for support to trace a future incomplete transaction without exposing restricted records.",
+    "question": "What helps support reconcile a transaction between systems?",
+    "answer": "Keep a stable reference on each side, record the last confirmed event, and assign the pending next step to the owner who can verify the outcome."
+  },
+  "performance-optimization-services": {
+    "heading": "Repeat a comparison with equivalent conditions",
+    "check": "Select one route or operation users report as slow. Compare the same dataset, device or environment, and measurement method before and after a scoped change. Record which conditions differ, including test-data size or cache state, so the reviewer can judge the comparison fairly.",
+    "handoff": "Return the measurements and observation notes, the code or configuration change, and the flows checked for regressions. If several changes were made together, label where the evidence does not isolate one cause and let the application owner choose the next check.",
+    "question": "How should performance results be described?",
+    "answer": "State what was measured, the conditions, and which flow was checked. Keep unresolved assumptions visible and avoid extending the result to traffic or devices outside the sample."
+  },
+  "python-development-service": {
+    "heading": "Check how a job behaves when an input is incomplete",
+    "check": "Pick one representative file or scheduled job. Run it in the approved test environment using normal and incomplete inputs, then check the recorded output and the status the operator sees. For jobs used by another system, confirm which existing file format and fields the consumer expects.",
+    "handoff": "Return the code change, accepted input examples, test outputs, and instructions for recognizing an incomplete run. The job owner should be able to tell when new results were published and which records still require action.",
+    "question": "What should a job handoff include for the operator?",
+    "answer": "Show how to identify the run, locate expected outputs, and interpret the agreed status for missing or unusable input."
+  },
+  "qa-automation-engineering": {
+    "heading": "Check that a test failure is useful to the developer",
+    "check": "Select one stable regression scenario and run it against an approved test build with a known expected result. Use a controlled fixture to confirm the report explains the failing assertion and points to the affected screen or state. Record the browser and fixture versions used for the review.",
+    "handoff": "Give the reviewer the test change, the run reference, and the evidence needed to reproduce an unexpected result. Flag timing-sensitive tests for the suite owner to review rather than increasing retries without documenting why.",
+    "question": "What evidence should a regression test produce?",
+    "answer": "Provide the expected and observed state, the test data reference, and the build and browser used. Include a trace or screenshot when it makes the result easier to reproduce."
+  },
+  "react-developers-with-a-lead": {
+    "heading": "Use a shared component change to test the review rhythm",
+    "check": "Choose a bounded component change with at least two existing callers. Have the lead review the props, design pattern, and evidence from both screens. Capture which choices can be made within the team and which require the internal owner’s decision before changing behavior for existing callers.",
+    "handoff": "Return the component diff, the affected screens, and the named reviewer for follow-up decisions. The receiving lead can see what was approved, how the change was exercised, and which related requests should remain separate backlog items.",
+    "question": "How can a lead show that a shared change was reviewed?",
+    "answer": "Record the screens and states checked, the relevant design or implementation decision, and the remaining decision owner for any caller that was outside scope."
+  },
+  "react-frontend-development": {
+    "heading": "Compare the component across two real usage patterns",
+    "check": "Review one shared element where it appears in a dense layout and in a narrow mobile view. Test the expected keyboard path, focus after an action, and visible feedback for a missing or invalid input. Record which existing design tokens and component props the change relies on.",
+    "handoff": "Give the UI owner screenshots or preview references at the agreed widths, the states exercised, and compatibility notes for existing callers. Separate design decisions awaiting approval from implementation work that is ready to merge.",
+    "question": "How do we check accessibility on a small UI change?",
+    "answer": "Test keyboard order, visible focus, and the name or feedback the control provides. Use the existing accessibility criteria and record which component states were checked."
+  },
+  "shopify-theme-development": {
+    "heading": "Check a theme preview with a changed variant selection",
+    "check": "Use an approved theme preview and test products with several variants, including an unavailable option. Compare the selected variant, content shown in the product view, and the corresponding cart item at the test widths. Review the usual editor controls alongside the storefront behavior.",
+    "handoff": "Send the store owner the theme preview, product fixture and screen sizes checked, and any assumptions about installed extensions. Keep decisions about publishing, pricing, and production store settings with the store owner.",
+    "question": "What should the theme owner review in preview?",
+    "answer": "Check the product states and editor settings affected by the change, including what happens when a variant is unavailable or content is omitted."
+  },
+  "wordpress-content-and-layout-changes": {
+    "heading": "Check an edited page with short and long content",
+    "check": "Use an approved draft copy to compare the proposed layout with a short title and a long paragraph or heading. Check editor preview and published-style rendering at phone and desktop widths. Verify the source links and heading order on the revised page before requesting approval.",
+    "handoff": "Give the content owner the preview, affected blocks or templates, and the changes that require editorial sign-off. If a shared component affects other pages, point to representative examples so the owner knows what else was checked.",
+    "question": "What should a content-layout handoff include?",
+    "answer": "Include the preview and affected pages, the changed blocks, and any content or heading decisions still waiting on approval."
+  },
+  "wordpress-engineering": {
+    "heading": "Review a block change with existing page content",
+    "check": "Choose a page that uses the current block and an approved draft created with its new settings. Compare how both render in the editor preview and on the test page, including a field left blank and a long heading. Document which theme and plugin versions were part of the check.",
+    "handoff": "Return the change, the representative page links, and any existing settings that need attention during release. Let the site owner choose when to publish after reviewing the editor experience and the effect on shared templates.",
+    "question": "How do we account for WordPress pages built with older settings?",
+    "answer": "Include an existing page in the preview review. Check that its saved content and important display behavior carry through before approving a release."
+  },
+  "wordpress-error-and-outage-fixing": {
+    "heading": "Record the conditions of a recovery check",
+    "check": "Identify the affected route and the time the issue was first observed from approved status reports. Check the expected page behavior in the approved staging or recovery workflow and compare results before and after the change. Record what was confirmed and which symptoms are still being monitored.",
+    "handoff": "Give the site owner the affected routes, observed status, change reference, and next monitoring owner. Keep incident history with the authorized team and record which customer-facing paths were restored before closing the handoff.",
+    "question": "What makes a recovery handoff useful to the next shift?",
+    "answer": "Include the affected pages, last confirmed health check, exact change reference, and any symptom the next owner still needs to watch."
+  }
+}

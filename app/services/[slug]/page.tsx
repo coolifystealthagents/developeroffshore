@@ -4,6 +4,7 @@ import ScopeExample from '../ScopeExample';
 import Image from 'next/image';
 import { serviceEditorial } from '../editorial';
 import deliveryDetails from '../delivery-details.json';
+import acceptanceReviews from '../acceptance-reviews.json';
 import '../directory.css';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
@@ -13,6 +14,14 @@ import { site } from '../../data';
 import { LaneVisual } from '../../lane-visual';
 
 const base = `https://${site.domain.toLowerCase()}`;
+
+const reviews: Readonly<Record<string, {
+  heading: string;
+  check: string;
+  handoff: string;
+  question: string;
+  answer: string;
+}>> = acceptanceReviews;
 
 const laneTags: Record<string, readonly string[]> = {
   'next-js-application-development': ['Next.js', 'App Router', 'TypeScript'],
@@ -88,6 +97,7 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
 
   const editorial = service && serviceEditorial[service.slug];
   const details = deliveryDetails[slug as keyof typeof deliveryDetails];
+  const review = reviews[slug];
   const title = offering?.editorial?.heading ?? offering?.title ?? service!.title;
   const description = offering?.deliverable ?? service!.desc;
   const sectionNotes = offering?.editorial?.sections ?? [];
@@ -133,7 +143,7 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
         <section className="dx-detail-hero">
           <div className="dx-pagehero-bg" aria-hidden="true" />
           <div className="dx-container dx-detail-grid">
-            <div className="service-layout-title" data-service-masthead="engineering-brief">
+            <div className="service-layout-title" data-service-masthead="engineering-brief" data-long-title={title.length > 48 ? "" : undefined}>
               <div className="dx-breadcrumb"><a href="/">Home</a><span>/</span><a href={offering ? "/services#additional-services" : "/services"}>{offering ? "All services" : "Services"}</a><span>/</span><span>{title}</span></div>
               <p className="dx-eyebrow">Philippines-based engineering support</p>
               <h1>{title}</h1>
@@ -176,7 +186,10 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
             <a href="#lane">Inside the lane</a>
             <a href="#rhythm">Workflow</a>
             <a href="#controls">Controls</a>
-            <a href="#tech-handoff">Handoff</a><a href="#working-example">Worked example</a><a href="#questions">Questions</a>
+            <a href="#tech-handoff">Handoff</a>
+            <a href="#review-checklist">Review checklist</a>
+            <a href="#working-example">Worked example</a>
+            <a href="#questions">Questions</a>
             <a href="#related">Related</a>
             <a className="dx-service-nav-cta" href="/contact-us">Scope this lane ↗</a>
           </div>
@@ -294,6 +307,11 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
           <p data-delivery-scenario="">{details.scenario}</p>
           <p data-delivery-handoff="">{details.handoff}</p>
           {offering && <><h3>Who owns the decision</h3><p>{offering.owner}</p></>}
+          <aside className="dev-acceptance-review" id="review-checklist" aria-labelledby="acceptance-review-heading" data-dev-review="">
+            <h3 id="acceptance-review-heading">{review.heading}</h3>
+            <p>{review.check}</p>
+            <p>{review.handoff}</p>
+          </aside>
           <a className="dx-btn" href="/contact-us">Review your delivery lane</a>
         </section>
         {offering ? (
@@ -332,6 +350,10 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
                 <summary>{details.question}</summary>
                 <p>{details.answer}</p>
               </details>
+              <details data-dev-review-faq="">
+                <summary>{review.question}</summary>
+                <p>{review.answer}</p>
+              </details>
             </div>
           </div>
         </section>
@@ -360,7 +382,7 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
             contactLabel="Schedule a consultation"
             servicesLabel="Compare all services"
           />
-        ) : <CTA />}
+        ) : <CTA servicesLabel="Compare all services" />}
       </main>
       <Footer />
     </>

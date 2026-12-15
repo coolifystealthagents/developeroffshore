@@ -331,3 +331,26 @@ main :is(.dx-service-page .dx-detail-grid, .confirmed-hero):has(> [data-service-
     padding: .65rem .8rem;
   }
 }
+
+.dx-service-page .dev-acceptance-review {
+  margin-block: 1.6rem 1.35rem;
+  padding: clamp(1rem, 3vw, 2rem);
+  border-inline-start: .25rem solid var(--service-layout-ink);
+  background: var(--service-layout-surface);
+  color: #152447;
+  scroll-margin-top: 7.5rem;
+}
+
+.dx-service-page .dev-acceptance-review :is(h3, p) {
+  max-width: 74ch;
+  color: inherit;
+}
+
+.dx-service-page .dev-acceptance-review h3:first-child { margin-block-start: 0; }
+.dx-service-page .dev-acceptance-review p:last-child { margin-block-end: 0; }
+
+@media (max-width: 360px) {
+  main.dx-service-page .dx-detail-grid > [data-service-masthead][data-long-title] h1 {
+    font-size: clamp(1.18rem, 6vw, 1.4rem) !important;
+  }
+}
