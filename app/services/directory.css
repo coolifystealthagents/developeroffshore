@@ -1,6 +1,7 @@
 .dev-directory-jumps { display: flex; flex-wrap: wrap; gap: .8rem 1.4rem; padding-block: 1rem; }
 .dev-directory-jumps a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
 .dev-lane-group { border-top: 1px solid currentColor; padding-block: clamp(1.2rem, 4vw, 3rem); }
+.dev-directory-anchor { display: block; scroll-margin-top: 7.5rem; }
 .dev-lane-group > h3 { font-size: clamp(1.4rem, 3vw, 2.4rem); margin: 0 0 1rem; }
 .dev-lane-group .dx-lane-copy h4 { font-size: clamp(1.1rem, 2vw, 1.45rem); margin: 0; }
 .dx-lane-thumb.dev-photo { display: block; padding: 0; overflow: hidden; }
@@ -12,6 +13,22 @@
 .dev-faq .sp-faq-list { max-width: 49rem; margin: 1rem auto 0; }
 
 .dx-service-page .sp-rhythm { padding-block: clamp(2.25rem, 5vw, 4.5rem); }
-.dx-service-page .sp-rhythm-grid { gap: clamp(1.5rem, 4vw, 3.5rem); }
+.dx-service-page .sp-rhythm-grid {
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(1.25rem, 3vw, 2rem);
+}
+.dx-service-page .sp-rhythm h2 { margin-bottom: 0; }
+.dx-service-page .sp-timeline span { font-size: .6875rem; }
+.dx-service-page .sp-timeline p { color: #b4c2d4; font-size: .875rem; }
+@media (min-width: 760px) {
+  .dx-service-page .sp-timeline {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: clamp(1rem, 2.5vw, 2rem);
+    padding: 0;
+    border: 0;
+  }
+  .dx-service-page .sp-timeline article { padding-block-start: 1rem; border-top: 1px solid rgb(127 231 255 / 28%); }
+  .dx-service-page .sp-timeline article::before { inset: -5px auto auto 0; }
+}
 .dx-service-page .dev-handoff p { max-width: 68ch; }
 .dx-service-page .dev-handoff h3 { margin-top: 1.25rem; }

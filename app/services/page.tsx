@@ -138,6 +138,7 @@ export default function Services() {
               {directoryGroups.map(([id, title]) => <a key={id} href={`#${id}`}>{title}</a>)}
             </nav>
             {directoryGroups.map(([id, title]) => <section className="dev-lane-group" key={id} id={id} aria-labelledby={`${id}-title`}>
+              {id === "teams" && <span id="additional-services" className="dev-directory-anchor" aria-hidden="true" />}
               <h3 id={`${id}-title`}>{title}</h3>
               <div className="dx-lanes">
               {catalog.filter(service => service.group === id).map((service, index) => (
