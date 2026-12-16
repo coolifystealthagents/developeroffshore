@@ -150,6 +150,7 @@ const RESEARCH_HEROES: Record<string, string> = {
 };
 
 const BLOG_HEROES: Record<string, string> = {
+  'software-development-dedicated-team': '/daily16/developeroffshore/software-development-dedicated-team.webp',
   'offshore-development-center': '/daily15/developeroffshore/offshore-development-center.webp',
   'developeroffshore-run-a-read-replica-lag-review-for-an-offshore-maintenance-pod': '/daily24/developeroffshore/developeroffshore-run-a-read-replica-lag-review-for-an-offshore-maintenance-pod.webp',
   'developeroffshore-write-a-cron-schedule-inventory-for-an-offshore-handover': '/daily24/developeroffshore/developeroffshore-write-a-cron-schedule-inventory-for-an-offshore-handover.webp',
