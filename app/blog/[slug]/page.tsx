@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import type { ReactNode } from 'react';
 import { notFound } from 'next/navigation';
 import { Header, Footer, JsonLd } from '../../components';
 import { blogPosts, site, type BlogPost } from '../../data';
@@ -6,6 +7,7 @@ import { articleThumbnail } from '../../article-thumbnails';
 import { compactSeoDescription, compactSeoTitle } from '../../seo-metadata';
 import { ArticleToc } from '../../article-toc';
 import Oct22MobileToc from '../../oct22-mobile-toc';
+import { articleExtras } from '../../offshore-development-center-extra';
 
 const baseUrl = 'https://developeroffshore.com';
 const headingId = (heading: string) => heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -19,6 +21,45 @@ const publicationDateFormatter = new Intl.DateTimeFormat('en-US', {
 
 function formatPublicationDate(value: string) {
   return publicationDateFormatter.format(new Date(`${value}T00:00:00Z`));
+}
+
+function renderInline(text: string): ReactNode[] {
+  const parts: ReactNode[] = [];
+  const pattern = /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g;
+  let last = 0;
+  let match: RegExpExecArray | null;
+  let key = 0;
+  while ((match = pattern.exec(text))) {
+    if (match.index > last) parts.push(text.slice(last, match.index));
+    const href = match[2];
+    parts.push(<a key={`inline-${key++}`} href={href}>{match[1]}</a>);
+    last = match.index + match[0].length;
+  }
+  if (last < text.length) parts.push(text.slice(last));
+  return parts;
+}
+
+type ArticleFaq = { question: string; answer: string };
+type ArticleBannerData = { label: string; href: string; note: string; cta?: string };
+type ArticleSection = NonNullable<BlogPost['sections']>[number] & { faqs?: ArticleFaq[] };
+type ArticlePost = Omit<BlogPost, 'sections'> & {
+  intro?: string[];
+  banners?: ArticleBannerData[];
+  sections?: ArticleSection[];
+};
+
+function withArticleExtras(post: BlogPost): ArticlePost {
+  const extra = articleExtras[post.slug];
+  if (!extra) return post as ArticlePost;
+  return {
+    ...post,
+    intro: extra.intro,
+    banners: extra.banners,
+    sections: post.sections?.map((section) => ({
+      ...section,
+      faqs: extra.sectionFaqs?.[section.heading] ?? (section as ArticleSection).faqs,
+    })),
+  };
 }
 
 const defaultBanners = [
@@ -65,19 +106,19 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   };
 }
 
-function ArticleBanner({ index, post }: { index: number; post: BlogPost }) {
+function ArticleBanner({ index, post }: { index: number; post: ArticlePost }) {
   const custom = post.relatedLinks?.[index === 2 ? post.relatedLinks.length - 1 : index];
-  const banner = custom
+  const banner = post.banners?.[index] ?? (custom
     ? { label: custom.label, href: custom.href, note: custom.note }
-    : defaultBanners[index];
+    : defaultBanners[index]);
   return (
-    <aside className="article-banner" data-banner-position={index + 1} aria-label={`Article next step ${index + 1}`}>
-      <span>Philippines developer staffing</span>
+    <aside className="article-banner" data-banner-position={index + 1} data-article-banner="true" aria-label={`Article next step ${index + 1}`}>
+      <span>Developer Offshore guide</span>
       <div>
         <strong>{banner.label}</strong>
         <p className="article-banner-note">{banner.note}</p>
       </div>
-      <a href={banner.href}>Open guide</a>
+      <a className="article-banner-cta" data-banner-cta="true" href={banner.href}>{'cta' in banner && banner.cta ? banner.cta : 'Open guide'}</a>
     </aside>
   );
 }
@@ -191,8 +232,9 @@ function WorkSampleGraphic({ post }: { post: BlogPost }) {
 
 export default async function Post({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const post = blogPosts.find((item) => item.slug === slug);
-  if (!post) notFound();
+  const found = blogPosts.find((item) => item.slug === slug);
+  if (!found) notFound();
+  const post = withArticleExtras(found);
 
   const articleUrl = `${baseUrl}/blog/${post.slug}`;
   const thumbnail = articleThumbnail('blog', post.slug, post.title);
@@ -238,7 +280,10 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
     { id: 'use-real-examples-safely', label: 'Use real examples safely' },
     { id: 'limit-access-and-name-the-handoff-owner', label: 'Limit access and name the handoff owner' },
   ];
-  const tocForSections = (sections: NonNullable<BlogPost['sections']>) => sections.map((section) => ({ id: headingId(section.heading), label: section.heading, level: 2 as const }));
+  const tocForSections = (sections: ArticleSection[]) => sections.flatMap((section) => [
+    { id: headingId(section.heading), label: section.heading, level: 2 as const },
+    ...(section.faqs ?? []).map((faq) => ({ id: headingId(faq.question), label: faq.question, level: 3 as const })),
+  ]);
   const toc = fullArticle ? [
     { id: 'key-takeaways', label: 'Key takeaways', level: 2 as const },
     ...tocForSections(firstSections),
@@ -255,15 +300,19 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
       { id: 'assessment-questions', label: 'Assessment questions', level: 2 as const },
       ...post.faqs.map((faq) => ({ id: headingId(faq.question), label: faq.question, level: 3 as const })),
     ] : []),
-    { id: 'provider-comparison-check', label: 'Provider comparison check', level: 2 as const },
-    ...(post.sources?.length ? [{ id: 'article-sources', label: 'Sources', level: 2 as const }] : []),
   ] : sectionToc;
 
-  const renderSections = (sections: NonNullable<BlogPost['sections']>) => sections.map((section) => (
-    <section className="article-panel" id={headingId(section.heading)} key={section.heading}>
-      <h2>{section.heading}</h2>
-      {section.body.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+  const renderSections = (sections: ArticleSection[]) => sections.map((section) => (
+    <section className="article-panel" key={section.heading}>
+      <h2 id={headingId(section.heading)}>{section.heading}</h2>
+      {section.body.map((paragraph) => <p key={paragraph}>{renderInline(paragraph)}</p>)}
       {section.bullets?.length ? <ul>{section.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}</ul> : null}
+      {section.faqs?.length ? section.faqs.map((faq) => (
+        <div className="faq-block" key={faq.question}>
+          <h3 id={headingId(faq.question)}>{faq.question}</h3>
+          {faq.answer.split(/\n\n+/).map((para, index) => <p key={index}>{renderInline(para)}</p>)}
+        </div>
+      )) : null}
     </section>
   ));
 
@@ -277,22 +326,27 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
           <JsonLd data={breadcrumbSchema} />
           {faqSchema ? <JsonLd data={faqSchema} /> : null}
           <header className="article-header">
-            <p className="eyebrow">{site.brand} guide</p>
-            <h1>{post.title}</h1>
-            {post.datePublished ? <p className="article-date">Published <time dateTime={post.datePublished}>{formatPublicationDate(post.datePublished)}</time></p> : null}
-            <p className="lead">{post.excerpt}</p>
-            <img className="article-featured-image" src={thumbnail.src} alt={thumbnail.alt} width={thumbnail.width} height={thumbnail.height}/>
+            <div className="article-hero">
+              <div className="article-hero-copy">
+                <p className="eyebrow">{site.brand} guide</p>
+                <h1>{post.title}</h1>
+                {post.datePublished ? <p className="article-date">Published <time dateTime={post.datePublished}>{formatPublicationDate(post.datePublished)}</time></p> : null}
+                <p className="lead">{post.excerpt}</p>
+              </div>
+              <img className="article-featured-image" src={thumbnail.src} alt={thumbnail.alt} width={thumbnail.width} height={thumbnail.height}/>
+            </div>
           </header>
           <div className="article-layout">
-            <aside className="article-sidebar" aria-label="Article navigation and next action">
-              <ArticleToc items={toc} titleId="blog-toc-title" />
-              <div className="article-sidebar-action"><h3>Plan your developer role</h3><p>Bring the workflow, first outcome, and review owner to a focused staffing conversation.</p><a href="/contact-us">Contact Us</a></div>
-            </aside>
             <div className="article-content">
           {fullArticle ? (
             <>
-              <section className="article-panel takeaways" id="key-takeaways">
-                <h2>Key takeaways</h2>
+              {post.intro?.length ? (
+                <section className="article-panel article-intro" id="article-intro">
+                  {post.intro.map((paragraph) => <p key={paragraph}>{renderInline(paragraph)}</p>)}
+                </section>
+              ) : null}
+              <section className="article-panel takeaways">
+                <h2 id="key-takeaways">Key takeaways</h2>
                 <ul>{post.keyTakeaways?.map((item) => <li key={item}>{item}</li>)}</ul>
               </section>
               <ArticleBanner index={0} post={post} />
@@ -332,9 +386,9 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
                 </section>
               ) : null}
               <ArticleBanner index={2} post={post} />
-              <aside className='article-rotation-banner article-rotation-banner-middle' data-article-banner='true'><p className='eyebrow'>Midpoint planning check</p><h2 id="provider-comparison-check">Compare providers against one written workflow</h2><p className='article-banner-note'>Use one task lane, one reviewer, and one quality check so each provider conversation is easier to judge.</p><a className='btn' href='/contact-us'>Contact Us</a></aside>{post.sources?.length ? (
+              {post.sources?.length ? (
                 <section className="article-panel sources-card" id="article-sources">
-                  <h2>Sources</h2>
+                  <h2>References</h2>
                   <ol>{post.sources.map((source) => <li key={source.url}><a href={source.url}>{source.name}</a>{source.note ? `: ${source.note}` : ''}</li>)}</ol>
                 </section>
               ) : null}
@@ -355,6 +409,10 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
             </>
           )}
             </div>
+            <aside className="article-sidebar" aria-label="Article navigation and next action">
+              <ArticleToc items={toc} titleId="blog-toc-title" />
+              <div className="article-sidebar-action"><h3>Plan your offshore team</h3><p>Bring the workflow, first outcome, and review owner to a focused staffing conversation.</p><a className="article-sidebar-cta" href="/contact-us">Contact Us</a><a className="article-sidebar-cta" href="/services/next-js-application-development">Next.js services</a></div>
+            </aside>
           </div>
         <p className='article-source-note'><a href="https://www.ilo.org/global/topics/non-standard-employment/WCMS_534825/lang--en/index.htm" target="_blank" rel="noopener noreferrer">International Labour Organization guidance on remote work arrangements</a> reinforces why remote role briefs should document expectations, communication rhythms, and accountable handoffs.</p>
         </article>
