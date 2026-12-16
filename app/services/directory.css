@@ -10,3 +10,8 @@
 .dev-faq .sp-faq-grid { display: block; }
 .dev-faq .sp-faq-grid > div:first-child { text-align: center; }
 .dev-faq .sp-faq-list { max-width: 49rem; margin: 1rem auto 0; }
+
+.dx-service-page .sp-rhythm { padding-block: clamp(2.25rem, 5vw, 4.5rem); }
+.dx-service-page .sp-rhythm-grid { gap: clamp(1.5rem, 4vw, 3.5rem); }
+.dx-service-page .dev-handoff p { max-width: 68ch; }
+.dx-service-page .dev-handoff h3 { margin-top: 1.25rem; }

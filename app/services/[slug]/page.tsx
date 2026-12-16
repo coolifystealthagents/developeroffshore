@@ -1,6 +1,5 @@
 import { OperatingNotes } from "../OperatingNotes";
 import { confirmedOfferings } from '../confirmed-offerings';
-import ScopeExample from '../ScopeExample';
 import Image from 'next/image';
 import { serviceEditorial } from '../editorial';
 import deliveryDetails from '../delivery-details.json';
@@ -198,19 +197,10 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
         <section className="dx-container sp-intro" id="overview">
           <div data-reveal>
             <p className="dx-eyebrow">The operating lane</p>
-            <h2>A bounded change with a named reviewer.</h2>
+            <h2>{scope?.heading ?? "Responsibilities and approvals"}</h2>
           </div>
           <div className="sp-intro-copy" data-reveal>
-            <p>
-              Backlogs become difficult to move when ownership, inputs, review time, and approval
-              boundaries remain implicit. This lane makes those parts visible before capacity is added.
-            </p>
-            <p>
-              The developer works inside your tools, records assumptions, and returns a reviewable
-              change. Your team keeps product priority, architecture, sensitive access, and production
-              approval.
-            </p>
-            {scope && <p>{scope.paragraphs[0]}</p>}
+            <p>{scope?.paragraphs[0] ?? "Your developer prepares the change in your repository. Your team retains the following decisions."}</p>
             <div className="sp-keep">
               <span>Product priority</span>
               <span>Architecture</span>
@@ -225,12 +215,11 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
           <div className="dx-container">
             <div className="dx-head" data-reveal>
               <div><p className="dx-eyebrow">Inside the lane</p><h2>What the work actually includes.</h2></div>
-              <p>Each part is written down before the first ticket so the review boundary is not left to interpretation.</p>
             </div>
             <div className="sp-lane-grid">
               <article className="sp-card" data-reveal>
                 <span>Inputs</span>
-                <h3>{scope?.heading ?? "What we need to begin"}</h3>
+                <h3>What we need to begin</h3>
                 {service ? <ul>{service.inputs.map((item) => <li key={item}>{item}</li>)}</ul> : (
                   <ul>{scope?.paragraphs.slice(1).map((paragraph) => <li key={paragraph}>{paragraph}</li>)}</ul>
                 )}
@@ -238,7 +227,7 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
               <article className="sp-card sp-card--dark" data-reveal>
                 <span>Outcomes</span>
                 <h3>{evidence?.heading ?? "What the first slice returns"}</h3>
-                <ul>{(service ? outcomes : [description, ...(evidence?.paragraphs ?? [])]).map((item) => <li key={item}>{item}</li>)}</ul>
+                <ul>{(service ? outcomes : evidence?.paragraphs ?? [description]).map((item) => <li key={item}>{item}</li>)}</ul>
               </article>
               <article className="sp-card" data-reveal>
                 <span>Responsibilities</span>
@@ -252,15 +241,8 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
         <section className="sp-rhythm" id="rhythm">
           <div className="dx-container sp-rhythm-grid">
             <div data-reveal>
-              <p className="dx-eyebrow dx-eyebrow--light">A practical workflow</p>
-              <h2>One lane. One reviewer. Reviewable evidence.</h2>
-              <p>
-                The engagement begins with a bounded result and a representative task. The developer
-                works in your approved tools, records assumptions, and prepares a reviewable change.
-              </p>
-              <ul className="dx-review-checks">
-                {controls.map((item) => <li key={item}>{item}</li>)}
-              </ul>
+              <p className="dx-eyebrow dx-eyebrow--light">Working sequence</p>
+              <h2>From brief to handoff</h2>
             </div>
             <div className="sp-timeline" data-reveal>
               {rhythm.map(([label, title, body]) => (
@@ -293,8 +275,7 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
           <div className="sp-boundary-card" data-reveal>
             <div>
               <p className="dx-eyebrow dx-eyebrow--light">Proof boundaries</p>
-              <h2>What this lane does not promise.</h2>
-              <p>A focused test or successful review is not a guarantee of reliability, security, or business outcomes.</p>
+              <h2>Limits and approvals</h2>
             </div>
             <ul>{boundaries.map((item) => <li key={item}>{item}</li>)}</ul>
           </div>
@@ -303,10 +284,9 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
         <section className="dx-container dev-handoff" id="tech-handoff">
           {offering && <span id="offering-handoff" className="service-legacy-anchor" />}
           <h2>{editorial ? editorial.title : "The handoff your team can review"}</h2>
-          <p>{editorial ? editorial.handoff : description}</p>
+          {editorial && <p>{editorial.handoff}</p>}
           <p data-delivery-scenario="">{details.scenario}</p>
           <p data-delivery-handoff="">{details.handoff}</p>
-          {offering && <><h3>Who owns the decision</h3><p>{offering.owner}</p></>}
           <aside className="dev-acceptance-review" id="review-checklist" aria-labelledby="acceptance-review-heading" data-dev-review="">
             <h3 id="acceptance-review-heading">{review.heading}</h3>
             <p>{review.check}</p>
@@ -325,7 +305,6 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
                 {paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
               </div>
             ))}
-            <ScopeExample id={title} />
           </section>
         ) : (
           <OperatingNotes slug={slug} className="dx-container dev-handoff" />
@@ -336,7 +315,6 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
             <div data-reveal>
               <p className="dx-eyebrow">Questions teams ask</p>
               <h2>Before you commit to the lane.</h2>
-              <p>Bring a representative ticket and the reviewer's name. That is enough to have a useful first conversation.</p>
               <a className="dx-link" href="/contact-us">Talk through the lane ↗</a>
             </div>
             <div className="sp-faq-list">
@@ -361,7 +339,6 @@ export default async function Service({ params }: { params: Promise<{ slug: stri
         <section className="dx-container sp-related" id="related">
           <div className="dx-head" data-reveal>
             <div><p className="dx-eyebrow">Adjacent capacity</p><h2>Related services.</h2></div>
-            <p>Add a neighboring lane only after the first one is dependable.</p>
           </div>
           <div className="sp-related-grid">
             {related.map((item) => (
