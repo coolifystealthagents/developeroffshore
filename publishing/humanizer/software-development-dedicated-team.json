@@ -1,0 +1,35 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/software-development-dedicated-team.before.md",
+  "before_sha256": "b8cce05cd51fe64fc0400829370d1b9f4919883a1ed4f8d136177400762f4ba3",
+  "audit_path": "publishing/humanizer/software-development-dedicated-team.audit.md",
+  "final_sha256": "916ceb300253f2541caad21210e60fd20581ca40ae937410ab9252363def60c3",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Software development dedicated team",
+    "Key takeaways",
+    "Understanding dedicated software development teams",
+    "Advantages of hiring dedicated teams",
+    "How to hire and onboard a dedicated team",
+    "Managing and collaborating with dedicated teams",
+    "Future trends in dedicated software development",
+    "FAQ: Differences between dedicated teams and other outsourcing models",
+    "What is a dedicated team?",
+    "How is it different from fixed price outsourcing?",
+    "How is it different from staff augmentation?",
+    "How is it different from a freelancer?",
+    "How is it different from a software shop?",
+    "How is it different from an in house team?",
+    "How is it different from a shared team?",
+    "When should I pick a dedicated team?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
