@@ -79,3 +79,6 @@ html{scroll-padding-top:104px}.nav[data-site-header]{position:sticky;top:0;z-ind
 .article-content .article-panel{background:transparent;border:0;box-shadow:none;padding:0;margin:0;border-radius:0}
 .article-content .article-panel>h2{margin-top:1.8em;margin-bottom:.65em}
 .article-content .article-panel>p{margin:0 0 1.15em;line-height:1.72}
+
+/* Leave the description available to screen readers. */
+html:root:has(link[rel="canonical"][href$="developeroffshore.com/services"]) body main figure.dx-detail-visual > figcaption:not(:has(a,button,input,h1,h2,h3,blockquote)){position:absolute!important;inset:auto!important;width:1px!important;height:1px!important;min-height:0!important;min-width:0!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;margin:-1px!important;padding:0!important;border:0!important;box-shadow:none!important;pointer-events:none!important}
