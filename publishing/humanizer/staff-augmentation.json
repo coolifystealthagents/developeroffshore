@@ -1,0 +1,32 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/staff-augmentation.before.md",
+  "before_sha256": "24e0170c78255643f85ca309291a48df8e1de48ccf7a0d646a88220ceff40129",
+  "audit_path": "publishing/humanizer/staff-augmentation.audit.md",
+  "final_sha256": "c3abaf393a3215efbb7757545a6114e37db954209f6cc6f49044a2c289b3058a",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Staff augmentation",
+    "Key takeaways",
+    "What is staff augmentation?",
+    "How staff augmentation works in software development",
+    "Benefits and limitations of staff augmentation",
+    "Comparison with other outsourcing models",
+    "Best practices for successful staff augmentation",
+    "FAQ: When to choose staff augmentation over dedicated teams",
+    "When is staff augmentation the better choice?",
+    "When is a dedicated team the better choice?",
+    "What's the main day-to-day difference?",
+    "Can staff augmentation cost less than a dedicated team?",
+    "What should I check before I sign?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
