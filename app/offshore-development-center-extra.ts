@@ -7,6 +7,57 @@ export type ArticleExtra = {
 };
 
 export const articleExtras: Record<string, ArticleExtra> = {
+  "staff-augmentation": {
+      "intro": [
+        "Staff augmentation is a way to add people to your team. You bring in outside workers for a set time. They fill a skill gap or help finish a project.",
+        "These workers join your team and do not take over the job. This guide shows how staff augmentation works in software work.",
+        "It also covers the tradeoffs and other hiring models. You will also find checks to make before you start."
+      ],
+      "banners": [
+        {
+          "label": "Turn your open role into a clear staffing brief",
+          "href": "/contact-us",
+          "cta": "Contact Us",
+          "note": "Share the stack, first outcomes, review owner, and timeline so the next step stays concrete."
+        },
+        {
+          "label": "See how the Next.js service handoff is scoped",
+          "href": "/services/next-js-application-development",
+          "cta": "See Next.js services",
+          "note": "Review the inputs, steps, and checks your team can expect when a team builds or fixes a web app."
+        },
+        {
+          "label": "Talk through a staff augmentation plan",
+          "href": "/contact-us",
+          "cta": "Contact Us",
+          "note": "Bring the role, time zone needs, and first outcome to a focused staffing conversation."
+        }
+      ],
+      "sectionFaqs": {
+        "FAQ: When to choose staff augmentation over dedicated teams": [
+          {
+            "question": "When is staff augmentation the better choice?",
+            "answer": "Pick staff augmentation when you have a clear, short gap. You may need one skill or extra hands for a release. Your own managers must have time to guide the worker each day."
+          },
+          {
+            "question": "When is a dedicated team the better choice?",
+            "answer": "Pick a dedicated team for longer work that needs many roles. It helps when you want a group with its own lead and shared habits. You still set the goals, but you guide fewer daily tasks."
+          },
+          {
+            "question": "What's the main day-to-day difference?",
+            "answer": "In staff augmentation, workers join under your leads. In a dedicated team, the group has its own lead. It shares updates at milestones, so pick by who owns the daily plan."
+          },
+          {
+            "question": "Can staff augmentation cost less than a dedicated team?",
+            "answer": "It can cost less for a short or narrow gap. You pay for fewer seats and less time. Still, compare the full plan, since rates, tools, and manager time all add to the total."
+          },
+          {
+            "question": "What should I check before I sign?",
+            "answer": "Check who directs the work and who owns the code and notes. Ask about access limits, time zone overlap, and replacement terms. Check the end date, notice rules, and local pay and hiring rules."
+          }
+        ]
+      }
+    },
   "software-development-dedicated-team": {
     "intro": [
       "A software development dedicated team is a group of developers who work only on your project. They are not shared with other clients. You pay for their time, and they become part of your daily work.",
