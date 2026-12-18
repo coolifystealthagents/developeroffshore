@@ -1,0 +1,32 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/hire-offshore-developers.before.md",
+  "before_sha256": "3fdcd874e933e8a34a5396a1f066b71fabb9c67c7ba8a1e4ee8124b96bfb99d5",
+  "audit_path": "publishing/humanizer/hire-offshore-developers.audit.md",
+  "final_sha256": "6c863c659b4e9afc66d18aa081a2cecc891a11f8feaa9fcd1001c3b1d78f01ed",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Hire offshore developers",
+    "Key takeaways",
+    "Steps to hire offshore software developers",
+    "Key criteria for selecting offshore talent",
+    "Onboarding and integration strategies",
+    "Legal and contractual considerations",
+    "Tips for maintaining long-term collaboration",
+    "FAQ: How to ensure quality when hiring offshore developers",
+    "What is the first step to ensure quality?",
+    "How can I test quality before I hire?",
+    "What habits keep quality high after the start?",
+    "How do I judge progress without watching every step?",
+    "What should I do if quality slips?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
