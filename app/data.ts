@@ -40,7 +40,7 @@ export const services = [
 
 export type BlogSource = { name: string; url: string; note?: string };
 
-export type BlogSection = { heading: string; body: string[]; bullets?: string[] };
+export type BlogSection = { heading: string; body: string[]; bullets?: string[]; faqs?: BlogFaq[] };
 
 export type BlogModule = { title: string; rows: { label: string; value: string }[] };
 
@@ -169,7 +169,29 @@ export const blogPosts: BlogPost[] = [
       },
       {
         "heading": "FAQ: How to ensure quality when hiring offshore developers",
-        "body": []
+        "body": [],
+        "faqs": [
+          {
+            "question": "What is the first step to ensure quality?",
+            "answer": "Set a clear standard before you hire. Name what \"done\" means for a task, from passing tests to a short demo. Put that standard in the role brief so every person sees it."
+          },
+          {
+            "question": "How can I test quality before I hire?",
+            "answer": "Give a small paid task that looks like your real work. Review the code, the notes, and the questions the person asks. A test task shows more than a resume alone."
+          },
+          {
+            "question": "What habits keep quality high after the start?",
+            "answer": "Ask for small pull requests, automated tests, and a quick review step. Check each piece of work against the standard you wrote. Use a short weekly review to catch small gaps early."
+          },
+          {
+            "question": "How do I judge progress without watching every step?",
+            "answer": "Look at real output each week. A pull request, test result, or working demo is clear proof of progress. Ask the worker to flag risks early, not after a deadline passes."
+          },
+          {
+            "question": "What should I do if quality slips?",
+            "answer": "Point to the exact gap and ask for a fix in a set time. Agree on the next check and write it down. If the gap keeps growing, use the contract review rules and adjust the role or team."
+          }
+        ]
       }
     ],
     "sources": [
