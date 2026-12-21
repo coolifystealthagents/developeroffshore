@@ -7,6 +7,68 @@ export type ArticleExtra = {
 };
 
 export const articleExtras: Record<string, ArticleExtra> = {
+  "outsourcing-software-development-companies": {
+    "intro": [
+      "Outsourcing software development companies are firms that build or extend software for other businesses. You hire them to do work your own team cannot do in time. That work may be a new app, a fix to an old system, or extra hands on a busy project.",
+      "This guide shows how these firms work and how to judge them. It lists real companies by region and specialty. It also covers the gains, the risks, and the steps for a safe start."
+    ],
+    "banners": [
+      {
+        "label": "Plan your software outsourcing brief",
+        "href": "/contact-us",
+        "cta": "Contact Us",
+        "note": "Share the scope, first result, review owner, and time zone needs so the next step stays concrete."
+      },
+      {
+        "label": "See how the Next.js service handoff is scoped",
+        "href": "/services/next-js-application-development",
+        "cta": "See Next.js services",
+        "note": "Review the inputs, steps, and checks your team can expect when a team builds or fixes a web app."
+      },
+      {
+        "label": "Compare your vendor shortlist with us",
+        "href": "/contact-us",
+        "cta": "Contact Us",
+        "note": "Bring the shortlist, scorecard, and test-task plan to a focused conversation about fit."
+      }
+    ],
+    "sectionFaqs": {
+      "FAQ: Choosing an outsourcing software company": [
+        {
+          "question": "What is an outsourcing software development company?",
+          "answer": "It is a firm that builds or supports software for other firms. You pay it to do work your own team cannot do. It may supply one expert, a full team, or a set project."
+        },
+        {
+          "question": "How is outsourcing different from offshoring?",
+          "answer": "Outsourcing means an outside firm does the work. Offshoring means the work is done in another country. A firm can be both, because it may have teams in many places."
+        },
+        {
+          "question": "Are big outsourcing companies always better?",
+          "answer": "No. A large firm may have more staff, but you might get less attention, and a smaller firm may fit a narrow job. Judge both on proof for work like yours."
+        },
+        {
+          "question": "How do I check an outsourcing company?",
+          "answer": "Read its site and ask for recent proof. Talk to past clients and give it a small paid task. Check its team, security habits, and written terms."
+        },
+        {
+          "question": "What should be in the contract?",
+          "answer": "Name the scope, dates, price, and payment terms. Say who owns the code and notes. Add rules for data, changes, and ending the deal."
+        },
+        {
+          "question": "What is a safe first step?",
+          "answer": "Start with one small paid task with a clear finish line. Use it to test how the firm works. Then decide if a larger phase makes sense."
+        },
+        {
+          "question": "How do I avoid cost surprises?",
+          "answer": "Ask what is not included in the quote. Track all changes in writing. Compare the full cost, including your own review time."
+        },
+        {
+          "question": "How do I handle time zones?",
+          "answer": "Pick a firm with enough shared hours for hard talks. Written updates help at other times. Try the schedule in a small task before you commit."
+        }
+      ]
+    }
+  },
   "staff-augmentation": {
       "intro": [
         "Staff augmentation is a way to add people to your team. You bring in outside workers for a set time. They fill a skill gap or help finish a project.",

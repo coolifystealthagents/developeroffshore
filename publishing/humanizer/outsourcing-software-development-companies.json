@@ -1,0 +1,36 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/outsourcing-software-development-companies.before.md",
+  "before_sha256": "43ee8d2a0bed008a534a77b49a30263439ae58e9a501f8d5a16cbf84c7b5e6c7",
+  "audit_path": "publishing/humanizer/outsourcing-software-development-companies.audit.md",
+  "final_sha256": "a31286d25b9f428dd9ce5a5861fed25f653f66d9387d19c3d81405aa62f8ec36",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Outsourcing software development companies",
+    "Key takeaways",
+    "Overview of software development outsourcing",
+    "Criteria to evaluate outsourcing companies",
+    "Comparison of top software outsourcing companies by region and specialization",
+    "Top outsourcing companies in recent years",
+    "Benefits and risks of outsourcing",
+    "How to choose a trustworthy outsourcing partner",
+    "FAQ: Choosing an outsourcing software company",
+    "What is an outsourcing software development company?",
+    "How is outsourcing different from offshoring?",
+    "Are big outsourcing companies always better?",
+    "How do I check an outsourcing company?",
+    "What should be in the contract?",
+    "What is a safe first step?",
+    "How do I avoid cost surprises?",
+    "How do I handle time zones?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
