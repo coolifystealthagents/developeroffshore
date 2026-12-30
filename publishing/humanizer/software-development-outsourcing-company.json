@@ -1,0 +1,33 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/software-development-outsourcing-company.before.md",
+  "before_sha256": "3fca8e3b277ba9acd02440bfabc9fe399ffee47f172346d2e7c93eece3c53ccf",
+  "audit_path": "publishing/humanizer/software-development-outsourcing-company.audit.md",
+  "final_sha256": "ef9de0692db32918e9fb48de0754f304a8c9d2c07c37923b6fa5182653137bcc",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Software development outsourcing company",
+    "Key takeaways",
+    "Introduction to software development outsourcing",
+    "Role of AI in software outsourcing companies",
+    "Comparison of AI-focused outsourcing companies",
+    "Profiles of top AI software development outsourcing companies",
+    "Benefits of outsourcing software development",
+    "Key considerations when choosing an outsourcing company",
+    "FAQ: How AI impacts software outsourcing decisions",
+    "How does AI impact software outsourcing decisions?",
+    "Will AI replace outsourced developers?",
+    "How do I check a vendor's AI skills?",
+    "What should the contract say about AI tools?",
+    "How do I protect data when a vendor uses AI?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
