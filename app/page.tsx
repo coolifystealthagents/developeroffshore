@@ -265,8 +265,8 @@ export default function Home() {
         <section className="dx-section dx-section--dark">
           <div className="dx-container dx-team">
             <figure className="dx-team-media" data-tilt data-tilt-strength="2">
-              <img src="/images/stealth-agents-team-bacolod.jpg" alt="StealthAgents team outside the Bacolod City Government Center" loading="lazy" />
-              <figcaption>StealthAgents team · Bacolod City, Philippines</figcaption>
+              <img src="/section-images/M-PEOPLE-003.webp" alt="Assistant meeting with colleagues" loading="lazy" />
+              <figcaption>Team meeting at Stealth Agents</figcaption>
             </figure>
             <div className="dx-team-copy" data-reveal>
               <p className="dx-eyebrow dx-eyebrow--light">The team behind the pod</p>
