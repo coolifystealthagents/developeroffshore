@@ -7,6 +7,56 @@ export type ArticleExtra = {
 };
 
 export const articleExtras: Record<string, ArticleExtra> = {
+  "dedicated-development-team": {
+    "intro": [
+      "A dedicated development team is a group of tech experts who work only on your project. They stay with you for the whole build. You do not share them with other clients.",
+      "This guide explains the idea in plain words. It shows what these teams do and how to pick one. It also covers how to lead the team well."
+    ],
+    "banners": [
+      {
+        "label": "Plan your dedicated team brief",
+        "href": "/contact-us",
+        "cta": "Contact Us",
+        "note": "Share the goal, first result, skills, and review owner so the next step stays concrete."
+      },
+      {
+        "label": "See how the Next.js service handoff is scoped",
+        "href": "/services/next-js-application-development",
+        "cta": "See Next.js services",
+        "note": "Review the inputs, steps, and checks your team can expect when a partner builds or fixes a web app."
+      },
+      {
+        "label": "Talk through your team plan",
+        "href": "/contact-us",
+        "cta": "Contact Us",
+        "note": "Bring the draft plan, key risks, and review schedule to a focused talk about fit."
+      }
+    ],
+    "sectionFaqs": {
+      "FAQ: When to hire a dedicated development team": [
+        {
+          "question": "When should I hire a dedicated development team?",
+          "answer": "Hire one when your work will last a long time and your needs may change. It fits best when you need steady people who learn your product well. It also fits when you need skills you do not have in-house."
+        },
+        {
+          "question": "When is a dedicated team a poor fit?",
+          "answer": "It is a poor fit for tiny or one-time tasks with a clear list of steps. A fixed-price project may cost less for that kind of work. You should also skip it if you cannot give clear goals or regular feedback."
+        },
+        {
+          "question": "How big should the team be?",
+          "answer": "Start small and grow as the work grows. A small team can ship a first version and learn from it. Add people only when you see a clear need."
+        },
+        {
+          "question": "How long does it take to set up a dedicated team?",
+          "answer": "Setup time varies by team and role. As an example, a small team may take two to four weeks to start. That is only an example, not a promise.\n\nA clear plan helps you move faster."
+        },
+        {
+          "question": "How do I keep the cost in check?",
+          "answer": "Set a budget and a clear scope at the start. Ask for regular updates on hours and progress. Review the plan often so changes do not pile up."
+        }
+      ]
+    }
+  },
   "software-development-outsourcing-company":   {
     "intro": [
       "# Software development outsourcing company",

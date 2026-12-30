@@ -1,0 +1,32 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/dedicated-development-team.before.md",
+  "before_sha256": "2835a8e08efbf2f2daa630acb785d24eb8a05b7a982c6c1194da292bd4963117",
+  "audit_path": "publishing/humanizer/dedicated-development-team.audit.md",
+  "final_sha256": "b8ebf54793919f18034194a87e8f6318eb673635919cb1d37999fdbd5a7380e9",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Dedicated development team",
+    "Key takeaways",
+    "What is a dedicated development team?",
+    "Advantages of hiring a dedicated team",
+    "When to hire a dedicated development team",
+    "How to hire and manage a dedicated software development team",
+    "Common challenges and solutions",
+    "FAQ: When to hire a dedicated development team",
+    "When should I hire a dedicated development team?",
+    "When is a dedicated team a poor fit?",
+    "How big should the team be?",
+    "How long does it take to set up a dedicated team?",
+    "How do I keep the cost in check?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

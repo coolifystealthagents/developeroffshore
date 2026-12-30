@@ -150,6 +150,7 @@ const RESEARCH_HEROES: Record<string, string> = {
 };
 
 const BLOG_HEROES: Record<string, string> = {
+  'dedicated-development-team': '/daily30/developeroffshore/dedicated-development-team.webp',
   'software-development-outsourcing-company': '/daily29/developeroffshore/software-development-outsourcing-company.webp',
   'outsourcing-software-development-companies': '/daily19/developeroffshore/outsourcing-software-development-companies.webp',
   'hire-offshore-developers': '/daily18/developeroffshore/hire-offshore-developers.webp',
