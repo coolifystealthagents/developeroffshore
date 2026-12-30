@@ -7,6 +7,58 @@ export type ArticleExtra = {
 };
 
 export const articleExtras: Record<string, ArticleExtra> = {
+  "software-development-outsourcing-company":   {
+    "intro": [
+      "# Software development outsourcing company",
+      "A software development outsourcing company takes on part or all of a product build for another firm. The client keeps the goal, the budget, and the final say on what comes first. The vendor brings the people who write, test, and ship the code.",
+      "That sounds simple on a quote. In real life, two firms can charge the same price and still give you very different results. The gap often shows up six months later, when a small flaw grows into a delay.",
+      "This guide shows what these firms do and how AI has changed the work. It lists real firms, the gains, the risks, and the questions that spot a weak partner. Every number comes from a public source or is marked as an example."
+    ],
+    "banners": [
+      {
+        "label": "Plan your AI-ready software outsourcing brief",
+        "href": "/contact-us",
+        "cta": "Contact Us",
+        "note": "Share the scope, first result, review owner, and AI rules so the next step stays concrete."
+      },
+      {
+        "label": "See how the Next.js service handoff is scoped",
+        "href": "/services/next-js-application-development",
+        "cta": "See Next.js services",
+        "note": "Review the inputs, steps, and checks your team can expect when a team builds or fixes a web app."
+      },
+      {
+        "label": "Compare your vendor shortlist with a delivery team",
+        "href": "/contact-us",
+        "cta": "Contact Us",
+        "note": "Bring the shortlist, scorecard, and test-task plan to a focused talk about fit."
+      }
+    ],
+    "sectionFaqs": {
+      "FAQ: How AI impacts software outsourcing decisions": [
+        {
+          "question": "How does AI impact software outsourcing decisions?",
+          "answer": "AI changes the cost and speed of many tasks. A team can write tests, draft code, and sum up notes faster. That can lower the price for simple work and raise the value of strong review.\n\nIt also changes what you should ask a vendor. Ask how they use AI, who checks the output, and which tools are allowed. Ask what data may go into a tool and where it stays."
+        },
+        {
+          "question": "Will AI replace outsourced developers?",
+          "answer": "AI can do more of the basic work now. It can draft small parts and spot simple bugs. Still, people set the goal, judge the fit, and own the result.\n\nMost firms still need strong people to plan the work and check it. A vendor with only junior staff and a model may struggle on a hard job. Ask who will review the AI output on your project."
+        },
+        {
+          "question": "How do I check a vendor's AI skills?",
+          "answer": "Ask for a live demo on a task like yours. Watch how the team plans the work and checks the output. Ask what a person had to fix after the tool ran.\n\nThen give a small paid task with a clear finish line. Ask the team to show its notes and its review steps. Compare the result with other firms in the same way."
+        },
+        {
+          "question": "What should the contract say about AI tools?",
+          "answer": "Name which tools staff may use and what data may go into them. State that the firm may not let a tool train on your code without your written ok. Say who owns the output and who checks it before release.\n\nAdd a rule for logs. Ask the firm to note where an AI tool helped and who reviewed the result. That makes a bug easier to trace later."
+        },
+        {
+          "question": "How do I protect data when a vendor uses AI?",
+          "answer": "Limit access to what the team needs for the job. Use named accounts and keep your own keys. Ask how the firm removes access when a person leaves.\n\nAsk if the firm uses public tools or private ones. Public tools may keep or reuse what staff paste into them. A written rule should name what is allowed and what is not."
+        }
+      ]
+    }
+  },
   "outsourcing-software-development-companies": {
     "intro": [
       "Outsourcing software development companies are firms that build or extend software for other businesses. You hire them to do work your own team cannot do in time. That work may be a new app, a fix to an old system, or extra hands on a busy project.",
