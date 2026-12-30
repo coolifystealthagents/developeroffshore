@@ -2,6 +2,8 @@ import type { Metadata } from 'next';
 import { Footer, Header } from '../components';
 import StandardContactForm from './StandardContactForm';
 import { TestimonialsRail } from '../booking-components';
+import TeamFilm from "../TeamFilm";
+
 
 export const metadata: Metadata = {
   title: { absolute: 'Contact Developer Offshore | Plan Your Engineering Team' },
@@ -132,7 +134,8 @@ export default function ContactUsPage() {
             </div>
           </div>
         </section>
-      </main>
+      <TeamFilm page="contact" />
+</main>
       <Footer />
     </>
   );

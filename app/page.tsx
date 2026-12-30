@@ -7,6 +7,8 @@ import { compareNewestBatchFirst } from './fleet-data';
 import { articleThumbnail } from './article-thumbnails';
 import { TestimonialsRail } from './booking-components';
 import { LaneVisual } from './lane-visual';
+import TeamFilm from "./TeamFilm";
+
 
 export const metadata: Metadata = {
   title: { absolute: 'Offshore Developers in the Philippines | Developer Offshore' },
@@ -339,7 +341,8 @@ export default function Home() {
             </div>
           </div>
         </section>
-      </main>
+      <TeamFilm page="home" />
+</main>
       <Footer />
     </>
   );

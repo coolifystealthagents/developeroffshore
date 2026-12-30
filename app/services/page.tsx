@@ -7,6 +7,8 @@ import { Header, Footer, CTA, JsonLd, PageHero, SectionHead } from '../component
 import { fleetServices } from '../fleet-data';
 import { site } from '../data';
 import { LaneVisual } from '../lane-visual';
+import TeamFilm from "../TeamFilm";
+
 
 const base = `https://${site.domain.toLowerCase()}`;
 const url = `${base}/services`;
@@ -230,7 +232,8 @@ export default function Services() {
 
 
             <CTA />
-      </main>
+      <TeamFilm page="services" />
+</main>
       <Footer />
     </>
   );
